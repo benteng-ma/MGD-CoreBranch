@@ -1,0 +1,24 @@
+{
+  "title": "MGD-CoreBranch: Code for Pathway choice shapes comparisons of experimental models with human meibomian gland dysfunction",
+  "creators": [
+    {
+      "name": "Ma, Benteng",
+      "affiliation": "Department of Ophthalmology, The Second Xiangya Hospital, Central South University, Changsha, China"
+    },
+    {
+      "name": "Chen, Baihua",
+      "affiliation": "Department of Ophthalmology, The Second Xiangya Hospital, Central South University, Changsha, China"
+    }
+  ],
+  "version": "v2.0.0",
+  "license": "mit",
+  "upload_type": "software",
+  "keywords": [
+    "meibomian gland dysfunction",
+    "transcriptomics",
+    "model selection",
+    "pathway enrichment",
+    "sensitivity analysis"
+  ],
+  "description": "Analysis scripts and selected derived data for a comparison of four experimental models with human meibomian gland dysfunction. Version 2 adds age- and sex-adjusted clinical fits, participant omissions, paired resampling across two representations of the same pathways, constant-gene checks and figure sources. The v2 directory contains the reproduction guide. Some historical scripts require additional source files. The MIT license covers original software. See LICENSES.md for documentation, source data and third-party attribution."
+}

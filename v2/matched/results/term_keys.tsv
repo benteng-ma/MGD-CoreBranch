@@ -1,0 +1,31 @@
+class_id	module_class	term_index	term
+1	adaptive_immune	0	Allograft Rejection
+1	adaptive_immune	1	B Cell Activation (GO:0042113)
+1	adaptive_immune	2	T Cell Activation (GO:0042110)
+2	epithelial_barrier_wound	0	Apical Junction
+2	epithelial_barrier_wound	1	Epithelial Cell Migration (GO:0010631)
+2	epithelial_barrier_wound	2	Epithelial Mesenchymal Transition
+2	epithelial_barrier_wound	3	Tight Junction Assembly (GO:0120192)
+2	epithelial_barrier_wound	4	Wound Healing (GO:0042060)
+3	innate_neuroimmune	0	Complement
+3	innate_neuroimmune	1	Inflammatory Response
+3	innate_neuroimmune	2	Macrophage Activation (GO:0042116)
+3	innate_neuroimmune	3	Positive Regulation of Neuroinflammatory Response (GO:0150078)
+4	interferon_positive_control	0	Interferon Alpha Response
+4	interferon_positive_control	1	Interferon Gamma Response
+5	lipid_metabolism	0	Fatty Acid Beta-Oxidation (GO:0006635)
+5	lipid_metabolism	1	Fatty Acid Metabolism
+5	lipid_metabolism	2	Lipid Biosynthetic Process (GO:0008610)
+5	lipid_metabolism	3	Lipid Transport (GO:0006869)
+6	mitochondrial_oxidative	0	Cellular Response to Oxidative Stress (GO:0034599)
+6	mitochondrial_oxidative	1	Mitochondrial Respiratory Chain Complex Assembly (GO:0033108)
+6	mitochondrial_oxidative	2	Oxidative Phosphorylation
+6	mitochondrial_oxidative	3	Reactive Oxygen Species Pathway
+7	secretion_proteostasis_ER	0	Endoplasmic Reticulum to Golgi Vesicle-Mediated Transport (GO:0006888)
+7	secretion_proteostasis_ER	1	Protein Secretion
+7	secretion_proteostasis_ER	2	Protein Secretion (GO:0009306)
+7	secretion_proteostasis_ER	3	Response to Endoplasmic Reticulum Stress (GO:0034976)
+7	secretion_proteostasis_ER	4	Unfolded Protein Response
+8	sensory_neuron_injury	0	Neuron Apoptotic Process (GO:0051402)
+8	sensory_neuron_injury	1	Response to Axon Injury (GO:0048678)
+8	sensory_neuron_injury	2	Sensory Perception of Pain (GO:0019233)

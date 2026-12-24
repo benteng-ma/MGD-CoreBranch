@@ -1,0 +1,25 @@
+State	Gene	log2FC_KO_vs_WT3	KO_CPM_above_all_3_WT
+Basal duct	Cxcl5	4.03	True
+Basal duct	Ifitm1	2.24	True
+Basal duct	Il1rn	-0.58	False
+Basal duct	Lcn2	1.95	True
+Differentiated duct	Cxcl5	0.96	True
+Differentiated duct	Ifitm1	1.43	True
+Differentiated duct	Il1rn	0.75	True
+Differentiated duct	Lcn2	2.29	True
+Defense/stress duct-like	Cxcl5	2.27	False
+Defense/stress duct-like	Ifitm1	2.7	True
+Defense/stress duct-like	Il1rn	1.63	True
+Defense/stress duct-like	Lcn2	2.37	True
+Cycling MG	Cxcl5	3.83	True
+Cycling MG	Ifitm1	2.13	True
+Cycling MG	Il1rn	1.71	True
+Cycling MG	Lcn2	2.42	True
+Early/differentiating meibocyte	Cxcl5	2.01	True
+Early/differentiating meibocyte	Ifitm1	1.27	True
+Early/differentiating meibocyte	Il1rn	1.13	True
+Early/differentiating meibocyte	Lcn2	2.62	True
+Lipogenic/differentiated meibocyte	Cxcl5	4.41	True
+Lipogenic/differentiated meibocyte	Ifitm1	3.87	True
+Lipogenic/differentiated meibocyte	Il1rn	1.48	True
+Lipogenic/differentiated meibocyte	Lcn2	3.24	True

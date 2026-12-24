@@ -1,0 +1,38 @@
+[
+  {
+    "filename": "uvb_reference.tsv",
+    "source": "art/inputs/MGD_DUAL_AXIS_CLASS_PROFILES_V3_2026-09-01.tsv",
+    "sha256": "d2ab64bdb10945bcaa6709ae93766389b9c5fb763c507d327e51744594221702",
+    "size": 16908
+  },
+  {
+    "filename": "clinical_filtered.tsv",
+    "source": "clinical/qc/loo_classes.tsv",
+    "sha256": "c561ba677de363733e377beca8d4e6ea26bfde5c74e6c7ab7440c10e7d5fde9d",
+    "size": 7308
+  },
+  {
+    "filename": "clinical_original_terms.tsv",
+    "source": "clinical/results/loo_terms.tsv",
+    "sha256": "afa271a2f6c00ff238a5a3bb95bbb3815489f7a934a91b461fab3b75d4cb3dfd",
+    "size": 56701
+  },
+  {
+    "filename": "clinical_filtered_terms.tsv",
+    "source": "clinical/qc/loo_terms.tsv",
+    "sha256": "5dc65cb7cf2151ea580c8be7269238178652c82b0ae4755382b98784e85fbd86",
+    "size": 56385
+  },
+  {
+    "filename": "matched_original.tsv",
+    "source": "matched/results/summary.tsv",
+    "sha256": "d18976addc1844f610875b16b4820b29e4339376cce6eb997d7a0c24f59f1c8a",
+    "size": 450
+  },
+  {
+    "filename": "matched_filtered.tsv",
+    "source": "matched/qc/results/summary.tsv",
+    "sha256": "ae84637fdeea8bca5ed1476ed5fbd40f63a588d5fb27415b3f60253bf9a4b678",
+    "size": 466
+  }
+]

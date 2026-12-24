@@ -1,0 +1,5 @@
+family	original_joint	qc_joint	both	original_only	qc_only	neither
+aging	17	19	12	5	7	9976
+Awat2_loss	7	10	5	2	5	9988
+Hsd3b6_loss	21	8	8	13	0	9979
+UVB	3113	3132	2942	171	190	6697

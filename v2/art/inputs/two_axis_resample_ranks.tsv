@@ -1,0 +1,5 @@
+family	rank_1_count	rank_2_count	rank_3_count	rank_4_count	resamples	nearest_2axis_fraction
+aging	1670	2401	3747	2182	10000	0.167
+Awat2_loss	1342	1325	2208	5125	10000	0.1342
+Hsd3b6_loss	3108	3054	2149	1689	10000	0.3108
+UVB	3880	3220	1896	1004	10000	0.388

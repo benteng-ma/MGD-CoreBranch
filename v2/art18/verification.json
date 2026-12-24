@@ -1,0 +1,35 @@
+[
+  {
+    "panel": 1,
+    "mode": "RGB",
+    "pixels": [
+      4416,
+      4002
+    ],
+    "dpi": 600,
+    "pdf_image_count": 0,
+    "pdf_missing_glyphs": 0
+  },
+  {
+    "panel": 2,
+    "mode": "RGB",
+    "pixels": [
+      4416,
+      4527
+    ],
+    "dpi": 600,
+    "pdf_image_count": 0,
+    "pdf_missing_glyphs": 0
+  },
+  {
+    "panel": 5,
+    "mode": "RGB",
+    "pixels": [
+      4416,
+      3522
+    ],
+    "dpi": 600,
+    "pdf_image_count": 0,
+    "pdf_missing_glyphs": 0
+  }
+]

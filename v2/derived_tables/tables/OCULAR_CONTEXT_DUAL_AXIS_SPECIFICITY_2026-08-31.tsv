@@ -1,0 +1,12 @@
+dataset	contrast	tissue	perturbation_family	context	defense_axis	epithelial_fate_axis
+GSE111496	LPS_LBP_vs_control_without_androgen	MG	HMGEC_inflammatory_induction	MG_or_HMGEC	0.6469281805939422	-0.007814982988222738
+GSE166784	Hsd3b6KO_vs_WT	MG	Hsd3b6_loss	MG_or_HMGEC	-0.20100483247881842	0.6518741944001583
+GSE17822	MGD_vs_normal_sex_adjusted	MG	clinical_MGD	MG_or_HMGEC	0.5218871979631741	0.5241066421875027
+GSE208297	AireKO_vs_WT	cornea	AireKO_lacripep	non_MG_ocular	0.8356761561688655	-0.5423234095904886
+GSE274496	GLI2_transgene_vs_WT	MG	GLI2_remodeling	MG_or_HMGEC	-0.18075017084078332	-0.811345448860765
+GSE291177	UVB_vs_control_in_WT	MG	UVB_stress	MG_or_HMGEC	0.2960542047881049	0.5656142055873178
+GSE292450	18h_contralateral_vs_baseline_contralateral	cornea	abrasion_LG_tear_cornea	non_MG_ocular	-0.6923476717897085	-0.33822482668453013
+GSE292450	18h_ipsilateral_vs_baseline_ipsilateral	cornea	abrasion_LG_tear_cornea	non_MG_ocular	0.5330474051396689	-0.20622640685300808
+GSE292547	18h_vs_baseline	LG	abrasion_LG_tear_cornea	non_MG_ocular	-1.1712071424697863	0.9888855471451244
+GSE292547	6h_vs_baseline	LG	abrasion_LG_tear_cornea	non_MG_ocular	-0.30708770653286876	0.9623739316035541
+GSE295860	duct_ligation_day0_vs_uninjured_day0	LG	LG_injury_WNT	non_MG_ocular	0.8236862673449732	-0.7132192655693197

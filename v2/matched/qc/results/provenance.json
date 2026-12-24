@@ -1,0 +1,37 @@
+{
+  "comparison": "Original draws and experimental estimates held fixed. Full clinical NES after exact-constant filtering.",
+  "python": "3.13.11",
+  "numpy": "2.3.5",
+  "rank_tolerance": 1e-10,
+  "script_sha256": "bbd89cebc62262fd5f778e01a310e4cfbd5c3b3e9faf1ae950ce75a8343c2a51",
+  "original_provenance_sha256": "12bf97adae2c766b433810e45e6734b977239e724b407a2d7dc7bb6bca40ed32",
+  "original_draws_sha256": "3f30f50f32cc2d8cad4c4c8db6404a2ebd3ee0d1a3e523ffbf12840d6396459c",
+  "qc_input_hashes": {
+    "clinical_qc_files_sha256": {
+      "loo_terms.tsv": "5dc65cb7cf2151ea580c8be7269238178652c82b0ae4755382b98784e85fbd86",
+      "loo_ranks.tsv": "72e0495f0034a24bcac2d04da474e98b19f31394fc65dad6585da88f4df27820",
+      "loo_classes.tsv": "c561ba677de363733e377beca8d4e6ea26bfde5c74e6c7ab7440c10e7d5fde9d",
+      "loo_fits.tsv": "96e89b56ae70c7907913de4a4edb9408c6d6ff54a2a760d450e1c6d0ca2f7f37"
+    },
+    "full_rows_sha256": {
+      "full_classes.tsv": "aaac4e024dac53934028b8e0c055e44693e1d5c092ac0b512102e8887eed5cc7",
+      "full_fits.tsv": "2be724ccc746899c0aaeff0f391b1ceec908cd364ede7e788481d3331dc13fb9",
+      "full_ranks.tsv": "6a6fc1b2411d67c0cdcf27e5c72c0ecc3c7ef6419a567bb5ff93340a6de18296",
+      "full_terms.tsv": "0e2169efdc371960f3c87d4503a858d9306c64a4eb0ce1bcc73cd69d232b3bb9"
+    }
+  },
+  "source_checks": 34,
+  "max_baseline_error": 4.440892098500626e-16,
+  "all_original_rank_bounds_reproduced": true,
+  "all_experimental_profiles_identical": true,
+  "results_sha256": {
+    "baseline_checks.tsv": "96f6ae8d4f5782dbee6e80ac8082764298f7c663f4f8df31fad188c248153bed",
+    "draw_ranks.tsv": "b291f521bc7e4bc43d8fd265cf3aea429e803b57b061efe43462528846aca285",
+    "draw_status.tsv": "6761e598f709742a5c8056de2bf26bc3f98f827f5e6f210f0edd51bdac1b5b9a",
+    "marginals.tsv": "408b5da55e4c389918f7d33c91f90b8e2dba2dcfe3d3f64b16541a5599ec7e9d",
+    "observed_ranks.tsv": "3a0ae9258b0c2dbf9f713e251d2e67fa571df6ebfaa8c40888ee4edc26103580",
+    "same_draw_comparison.tsv": "6562ad00b53407d15bc246db8816f7238189c168bbce3216554cdebb0b69cb75",
+    "summary.tsv": "ae84637fdeea8bca5ed1476ed5fbd40f63a588d5fb27415b3f60253bf9a4b678",
+    "transitions.tsv": "9a3c5b5f11abe25403b8c6c5d2bdaa4a971dbd894a90d7955a2bce674eb96ea6"
+  }
+}

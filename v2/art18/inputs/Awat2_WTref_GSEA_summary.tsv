@@ -1,0 +1,19 @@
+Comparison	Rank genes	Pathway	10-run stability	NES_min	NES_max	Max_FDR_q
+KO vs WT1	12520	Type II interferon	not stable			
+KO vs WT1	12520	Response to cytokine	not stable			
+KO vs WT1	12520	Defense response to virus	not stable			
+KO vs WT2	12538	Type II interferon	not stable			
+KO vs WT2	12538	Response to cytokine	not stable			
+KO vs WT2	12538	Defense response to virus	not stable			
+KO vs WT3	12798	Type II interferon	10/10 positive	1.899654	1.973419	0.002256
+KO vs WT3	12798	Response to cytokine	10/10 positive	1.516342	1.557765	0.031157
+KO vs WT3	12798	Defense response to virus	10/10 positive	1.454258	1.498229	0.029963
+KO vs WT mean	12551	Type II interferon	not stable			
+KO vs WT mean	12551	Response to cytokine	not stable			
+KO vs WT mean	12551	Defense response to virus	not stable			
+WT3 vs WT1	12626	Type II interferon	10/10 negative	-1.957496	-1.804565	0.0
+WT3 vs WT1	12626	Response to cytokine	not stable			
+WT3 vs WT1	12626	Defense response to virus	not stable			
+WT3 vs WT2	12651	Type II interferon	10/10 negative	-2.094048	-2.030577	0.0
+WT3 vs WT2	12651	Response to cytokine	not stable			
+WT3 vs WT2	12651	Defense response to virus	not stable			

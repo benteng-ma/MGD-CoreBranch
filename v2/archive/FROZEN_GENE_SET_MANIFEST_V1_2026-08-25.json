@@ -1,0 +1,15 @@
+{
+  "retrieved_utc": "2026-08-25T03:25:41.434329+00:00",
+  "gseapy_version": "1.1.9",
+  "organism_requested": "Human",
+  "symbol_normalization": "uppercase",
+  "libraries": [
+    "MSigDB_Hallmark_2020",
+    "GO_Biological_Process_2025"
+  ],
+  "set_count": 30,
+  "script_sha256": "152eac83cddf83ed34076ee376dc046c13df5e825f3880bac62876b65b9e9207",
+  "gmt_sha256": "7ee76cd392822071d86f5dd2e40411f75b8033a33857008f5338f29134763b8a",
+  "index_sha256": "eac61cb6121cdaa9cca321d28f09f1aecbd03e3e93c72dd9d396a1c783554bd7",
+  "random_seed_for_downstream_enrichment": 20260825
+}

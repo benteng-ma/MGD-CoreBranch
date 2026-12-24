@@ -1,0 +1,97 @@
+{
+  "numpy": "2.3.5",
+  "fit_checks": [
+    {
+      "run": "Full",
+      "design_rank": 4,
+      "constant_count": 1492,
+      "min_se_variable": 6.3062884932415125e-06
+    },
+    {
+      "run": "C1",
+      "design_rank": 4,
+      "constant_count": 1581,
+      "min_se_variable": 7.35866750269973e-06
+    },
+    {
+      "run": "C2",
+      "design_rank": 4,
+      "constant_count": 1648,
+      "min_se_variable": 7.141499214390996e-06
+    },
+    {
+      "run": "C3",
+      "design_rank": 4,
+      "constant_count": 1556,
+      "min_se_variable": 7.4397907081856434e-06
+    },
+    {
+      "run": "C4",
+      "design_rank": 4,
+      "constant_count": 1592,
+      "min_se_variable": 7.000544898444169e-06
+    },
+    {
+      "run": "C5",
+      "design_rank": 4,
+      "constant_count": 1554,
+      "min_se_variable": 6.809200685150939e-06
+    },
+    {
+      "run": "C6",
+      "design_rank": 4,
+      "constant_count": 1545,
+      "min_se_variable": 6.551710736251295e-06
+    },
+    {
+      "run": "M1",
+      "design_rank": 4,
+      "constant_count": 1569,
+      "min_se_variable": 7.1829017867838305e-06
+    },
+    {
+      "run": "M2",
+      "design_rank": 4,
+      "constant_count": 1563,
+      "min_se_variable": 7.047703018278138e-06
+    },
+    {
+      "run": "M3",
+      "design_rank": 4,
+      "constant_count": 1590,
+      "min_se_variable": 6.732463043682841e-06
+    },
+    {
+      "run": "M4",
+      "design_rank": 4,
+      "constant_count": 1561,
+      "min_se_variable": 7.1606920051744935e-06
+    },
+    {
+      "run": "M5",
+      "design_rank": 4,
+      "constant_count": 1606,
+      "min_se_variable": 6.8730550701851014e-06
+    },
+    {
+      "run": "M6",
+      "design_rank": 4,
+      "constant_count": 1625,
+      "min_se_variable": 3.536296466285894e-05
+    }
+  ],
+  "full_cohort": {
+    "max_abs_error_constant_t": 1.4759782272305793,
+    "min_t_constant": 2.1651165280285674,
+    "max_t_constant": 2.1651165280285674,
+    "max_abs_error_nonconstant_t": 3.463873632369996e-10,
+    "nonconstant_t_error_gt_1e_minus_10": 1,
+    "largest_difference_variable": {
+      "gene": "RESP18",
+      "t": 0.5536283663678315,
+      "t_archived": 0.5536283667142189,
+      "signal_range": 3.4788049871004034e-05,
+      "se": 6.3062884932415125e-06
+    }
+  }
+}

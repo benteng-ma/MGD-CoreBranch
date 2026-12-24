@@ -1,0 +1,6 @@
+family_count	innate_positive_count	recurrence_threshold	mixed_fate_class_count	fate_axis_min	fate_axis_max	fate_axis_range	recurrence_pass	branch_pass	occupancy_pass	all_three_pass	omitted_family
+4	4	4	2	0.12139200438387118	0.6518741944001583	0.530482190016287	True	True	False	False	Awat2_loss
+4	4	4	3	-0.6686870827938158	0.5656142055873178	1.2343012883811335	True	True	True	True	Hsd3b6_loss
+4	4	4	3	-0.6686870827938158	0.6518741944001583	1.320561277193974	True	True	True	True	UVB
+4	4	4	3	-0.6686870827938158	0.6518741944001583	1.320561277193974	True	True	True	True	aging
+4	4	4	3	-0.6686870827938158	0.6518741944001583	1.320561277193974	True	True	True	True	clinical_MGD

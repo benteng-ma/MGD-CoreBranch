@@ -1,0 +1,9 @@
+run	omitted_group	module_class	median_NES	within_profile_z
+Full	None	adaptive_immune	-0.9352629814385254	-1.7033973854449225
+Full	None	epithelial_barrier_wound	0.9599721996653442	0.3176991720119128
+Full	None	innate_neuroimmune	0.9217246825997476	0.2769116613940882
+Full	None	interferon_positive_control	1.8150033362519848	1.2295123886002317
+Full	None	lipid_metabolism	1.1964445188695358	0.5698754692031964
+Full	None	mitochondrial_oxidative	1.0861404491323716	0.4522461755714615
+Full	None	secretion_proteostasis_ER	-0.8632469703037305	-1.6265988363057429
+Full	None	sensory_neuron_injury	1.1156836810786006	0.48375135496977484

@@ -1,0 +1,18 @@
+{
+  "figure": "Figure S7",
+  "data_driven": true,
+  "inputs": "Archived GSE288952 permutations and observed summaries. All 8,000 assignments, 35 bins per panel. No new random draws.",
+  "font": "Arial",
+  "output_dpi": 600,
+  "python": "3.13.11",
+  "matplotlib": "3.10.8",
+  "numpy": "2.3.5",
+  "sha256": {
+    "Figure_S7.pdf": "6f563c66e53a435a23bf9e0496a52a7f9055bc341745f3b12b73f052b42b26d8",
+    "Figure_S7.png": "35e4bc1fd094e6522d8cb95b71ac4f8ca1bfc6e083c657582a2dd515ef7d72da",
+    "Figure_S7.svg": "7fa6e4a9495d27e40753fdb7a7ffc81cf9091371cb4b730de9176238da94663a",
+    "Figure_S7.tiff": "911cb93fd65124e21812e42a7b9388ab1cc15f8510b4dddb5226d855d4b5d20f",
+    "GSE288952_KROX20_AXIS_PERMUTATION_NULL_V3_2026-09-01.tsv": "c3e54d6057b7eb826299a5ed7f9d1255576a19ab1fdb937715d7768951d60b27",
+    "GSE288952_KROX20_AXIS_PERMUTATION_SUMMARY_V3_2026-09-01.tsv": "d8544988a3699943b151524cca181ad8de68772ae4ee265ccef566b623161bee"
+  }
+}

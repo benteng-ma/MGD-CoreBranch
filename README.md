@@ -1,89 +1,24 @@
-# MGD Core--Branch Transcriptomic Integration
+# MGD-CoreBranch
 
-## README v1.1.0 release
+**Pathway choice shapes comparisons of experimental models with human meibomian gland dysfunction**
 
-Reproducibility materials for:
+Benteng Ma and Baihua Chen
 
-**Cross-etiology transcriptomic integration reveals an
-inflammatory-defense core and distinct epithelial remodeling branches in
-meibomian gland dysfunction**
+[Version 2.0.0](https://github.com/benteng-ma/MGD-CoreBranch/releases/tag/v2.0.0) · [All archived versions](https://doi.org/10.5281/zenodo.22042997) · [Reproduction guide](v2/README.md)
 
-## Current release scope
+## What changed in version 2
 
-This release contains reproducibility materials for directly reprocessed
-analyses and manuscript-matched external validation modules.
+This release examines whether four experimental models resemble the same human gland profiles when the comparison uses two summary axes or eight response classes. It contains analysis scripts, selected derived data, figure sources, reference outputs and verification scripts. Start in [v2](v2/README.md). The analyses reuse published data.
 
-Included modules:
+In the full cohort, rat ultraviolet B injury ranked closest to the clinical profile on two axes and farthest across eight classes. The same change from first to fourth occurred in nine of 12 participant omissions and 31.13% of 10,000 matched pathway draws. The latter percentage counts both rankings within each draw. The recurrence estimate of 75.3% comes from a separate resampling question and falls below the 80% benchmark. No human gene passed the 5% false discovery threshold after adjustment for age and sex. The comparisons are exploratory and cannot establish clinical prediction or a universal response.
 
--   GSE274498 aging mouse MG formal cNMF analysis
--   GSE261036 Awat2-KO MG-state and sensitivity analyses
--   GSE166784 Hsd3b6-KO to Awat2-KO cross-model concordance
--   GSE17822 human MGD analysis
--   GSE291177 rat UVB external transfer validation
--   GSE111496 human MG epithelial inducibility analysis
--   GSE185613 exploratory audit
+## Where to start
 
-## Repository structure
+- [Clinical fits](v2/clinical/README.md) cover the full cohort, omissions and exactly constant genes.
+- [Matched pathway draws](v2/matched/README.md) compare both rankings on identical sampled terms. [The sensitivity check](v2/matched/qc/README.md) reuses those draws with the alternative clinical scores.
+- [Earlier comparisons](v2/audit/README.md) use separate draws and class omissions.
+- [Attribution and reuse](LICENSES.md) explains the scope of the software license and the original data terms.
 
-``` text
-MGD_CoreBranch_CodeRelease/
-├─ environment/
-├─ scripts/
-├─ source_data/
-├─ external_analysis/
-├─ results/
-├─ docs/
-└─ README.md
-```
+## Earlier versions
 
-## External analysis modules
-
-### GSE291177 external transfer
-
-Path:
-
-`external_analysis/GSE291177_external_transfer_v1/`
-
-This module contains the independent cross-species transfer validation
-of the frozen inflammatory-defense panel.
-
-### GSE111496 human MG epithelial analysis
-
-Path:
-
-`external_analysis/MGD_external_tests_GSE111496_GSE185613/`
-
-This module evaluates human MG epithelial inducibility and is
-interpreted as pathway-level support rather than universal fixed-gene
-replication.
-
-### GSE185613 audit
-
-The exploratory audit package is retained for transparency. The dataset
-was excluded from primary validation because of biological design
-limitations rather than statistical non-significance.
-
-## Data availability
-
-GitHub:
-
-https://github.com/benteng-ma/MGD-CoreBranch
-
-Zenodo version DOI:
-
-To be updated after v1.1.0 archival release.
-
-## Release history
-
-### v1.1.0
-
--   Added GSE291177 external transfer module.
--   Added GSE111496 human epithelial validation module.
--   Added GSE185613 exploratory audit.
--   Updated reproducibility documentation.
--   Prepared Zenodo archival release.
-
-## License
-
-Original code is released under MIT License unless otherwise stated.
-Dataset-derived files remain subject to original data source terms.
+The original top-level scripts, results, source data, environment and external analyses support [version 1.1.0](https://doi.org/10.5281/zenodo.22042998). The root MANIFEST.csv and SHA256SUMS.txt describe that earlier release. See its [original documentation](https://github.com/benteng-ma/MGD-CoreBranch/blob/v1.1.0/README.md) for the historical scope. Version 2 has a [separate checksum file](v2/SHA256SUMS.txt). Cite the version used in your work.

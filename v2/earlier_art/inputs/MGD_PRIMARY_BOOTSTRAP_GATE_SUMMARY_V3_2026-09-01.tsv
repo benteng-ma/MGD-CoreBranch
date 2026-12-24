@@ -1,0 +1,2 @@
+iterations	recurrence_pass_fraction	branch_pass_fraction	occupancy_pass_fraction	all_three_pass_fraction	median_innate_positive_families	median_mixed_fate_classes	median_fate_axis_range
+10000	0.7529	0.9976	0.8619	0.6387	4.0	3.0	1.2073971428233994

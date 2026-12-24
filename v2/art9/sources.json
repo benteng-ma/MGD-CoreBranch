@@ -1,0 +1,50 @@
+[
+  {
+    "filename": "loo_classes.tsv",
+    "sha256": "ae3d9fd9045818947db9f48b5f5d99f0c8f5d46e6f868c779f487f952775f8f1",
+    "bytes": 7311,
+    "source": "art/inputs/loo_classes.tsv"
+  },
+  {
+    "filename": "loo_ranks.tsv",
+    "sha256": "5ccf899720c6881b30896d9d56ffecb3849cc7adf42a808eb2271759c6b69aec",
+    "bytes": 4390,
+    "source": "art/inputs/loo_ranks.tsv"
+  },
+  {
+    "filename": "MGD_DUAL_AXIS_CLASS_PROFILES_V3_2026-09-01.tsv",
+    "sha256": "d2ab64bdb10945bcaa6709ae93766389b9c5fb763c507d327e51744594221702",
+    "bytes": 16908,
+    "source": "art/inputs/MGD_DUAL_AXIS_CLASS_PROFILES_V3_2026-09-01.tsv"
+  },
+  {
+    "filename": "MGD_PRIMARY_PROFILE_PAIRWISE_V3_2026-09-01.tsv",
+    "sha256": "766098a3039b24f1f7a125375c71cef4448e27178f07153590921af54bd57b63",
+    "bytes": 854,
+    "source": "art/inputs/MGD_PRIMARY_PROFILE_PAIRWISE_V3_2026-09-01.tsv"
+  },
+  {
+    "filename": "summary.tsv",
+    "sha256": "d18976addc1844f610875b16b4820b29e4339376cce6eb997d7a0c24f59f1c8a",
+    "bytes": 450,
+    "source": "art/inputs/summary.tsv"
+  },
+  {
+    "filename": "transitions.tsv",
+    "sha256": "bd5acc0cd07ff1233164f169ee3d2ed66ed62f6b7c491edeb28f1d0cc8109ddf",
+    "bytes": 1525,
+    "source": "art/inputs/transitions.tsv"
+  },
+  {
+    "filename": "term_classes.tsv",
+    "sha256": "b5c18759a2e2d511d5d8cdffb9cafcb85a4258750d03e74dfa69e6404bff3965",
+    "bytes": 1717,
+    "source": "clinical/input/term_classes.tsv"
+  },
+  {
+    "filename": "loo_fits.tsv",
+    "sha256": "657bf09e6b6d6dc7600cf6dc1f11e34bd2b1dc08b5747b245bde408fcf2d617e",
+    "bytes": 2168,
+    "source": "clinical/results/loo_fits.tsv"
+  }
+]

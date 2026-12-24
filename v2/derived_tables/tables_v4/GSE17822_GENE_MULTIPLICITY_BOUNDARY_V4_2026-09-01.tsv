@@ -1,0 +1,2 @@
+tested_genes	genes_BH_q_below_0_05	minimum_gene_level_BH_q	interpretation
+19593	0	0.9421952158642644	no individual gene survived genome-wide BH correction; pathway enrichment is the supported clinical level

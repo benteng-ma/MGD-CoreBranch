@@ -1,0 +1,541 @@
+sample	timepoint	vector	term	module_class	mapped_gene_count	term_score
+18hpLenti-GFP-1	18H	GFP	Apical Junction	epithelial_barrier_wound	197	0.009303083888976242
+18hpLenti-GFP-2	18H	GFP	Apical Junction	epithelial_barrier_wound	197	0.026742252047225454
+18hpLenti-GFP-3	18H	GFP	Apical Junction	epithelial_barrier_wound	197	-0.3163870630795335
+18hpLenti-Krox20-1	18H	KROX20	Apical Junction	epithelial_barrier_wound	197	0.42969442773548233
+18hpLenti-Krox20-2	18H	KROX20	Apical Junction	epithelial_barrier_wound	197	-0.6721361137177597
+18hpLenti-Krox20-3	18H	KROX20	Apical Junction	epithelial_barrier_wound	197	0.5227834131256075
+18hpLenti-GFP-1	18H	GFP	Epithelial Mesenchymal Transition	epithelial_barrier_wound	200	-0.16931891201669633
+18hpLenti-GFP-2	18H	GFP	Epithelial Mesenchymal Transition	epithelial_barrier_wound	200	-0.16944003651111902
+18hpLenti-GFP-3	18H	GFP	Epithelial Mesenchymal Transition	epithelial_barrier_wound	200	-0.5151019691946709
+18hpLenti-Krox20-1	18H	KROX20	Epithelial Mesenchymal Transition	epithelial_barrier_wound	200	0.5288309806836435
+18hpLenti-Krox20-2	18H	KROX20	Epithelial Mesenchymal Transition	epithelial_barrier_wound	200	-0.2392364317744962
+18hpLenti-Krox20-3	18H	KROX20	Epithelial Mesenchymal Transition	epithelial_barrier_wound	200	0.5642663688133387
+18hpLenti-GFP-1	18H	GFP	Protein Secretion	secretion_proteostasis_ER	95	0.2399641950997385
+18hpLenti-GFP-2	18H	GFP	Protein Secretion	secretion_proteostasis_ER	95	0.22419796961511634
+18hpLenti-GFP-3	18H	GFP	Protein Secretion	secretion_proteostasis_ER	95	-0.4072714883889971
+18hpLenti-Krox20-1	18H	KROX20	Protein Secretion	secretion_proteostasis_ER	95	0.44523783914744486
+18hpLenti-Krox20-2	18H	KROX20	Protein Secretion	secretion_proteostasis_ER	95	-1.0354097559984374
+18hpLenti-Krox20-3	18H	KROX20	Protein Secretion	secretion_proteostasis_ER	95	0.5332812405251343
+18hpLenti-GFP-1	18H	GFP	Unfolded Protein Response	secretion_proteostasis_ER	112	0.09391112835280488
+18hpLenti-GFP-2	18H	GFP	Unfolded Protein Response	secretion_proteostasis_ER	112	0.07622215934887785
+18hpLenti-GFP-3	18H	GFP	Unfolded Protein Response	secretion_proteostasis_ER	112	-0.17680254738658752
+18hpLenti-Krox20-1	18H	KROX20	Unfolded Protein Response	secretion_proteostasis_ER	112	0.2663439771070596
+18hpLenti-Krox20-2	18H	KROX20	Unfolded Protein Response	secretion_proteostasis_ER	112	-0.5536382156278318
+18hpLenti-Krox20-3	18H	KROX20	Unfolded Protein Response	secretion_proteostasis_ER	112	0.293963498205678
+18hpLenti-GFP-1	18H	GFP	Fatty Acid Metabolism	lipid_metabolism	156	0.2529907249502824
+18hpLenti-GFP-2	18H	GFP	Fatty Acid Metabolism	lipid_metabolism	156	0.2938062396913365
+18hpLenti-GFP-3	18H	GFP	Fatty Acid Metabolism	lipid_metabolism	156	0.1804800016127693
+18hpLenti-Krox20-1	18H	KROX20	Fatty Acid Metabolism	lipid_metabolism	156	-0.1037697861854684
+18hpLenti-Krox20-2	18H	KROX20	Fatty Acid Metabolism	lipid_metabolism	156	-0.5735138099179785
+18hpLenti-Krox20-3	18H	KROX20	Fatty Acid Metabolism	lipid_metabolism	156	-0.04999337015094228
+18hpLenti-GFP-1	18H	GFP	Oxidative Phosphorylation	mitochondrial_oxidative	199	0.2831709792050111
+18hpLenti-GFP-2	18H	GFP	Oxidative Phosphorylation	mitochondrial_oxidative	199	0.18634505579245111
+18hpLenti-GFP-3	18H	GFP	Oxidative Phosphorylation	mitochondrial_oxidative	199	0.40560533587078956
+18hpLenti-Krox20-1	18H	KROX20	Oxidative Phosphorylation	mitochondrial_oxidative	199	-0.3277145669058945
+18hpLenti-Krox20-2	18H	KROX20	Oxidative Phosphorylation	mitochondrial_oxidative	199	-0.0555324220804624
+18hpLenti-Krox20-3	18H	KROX20	Oxidative Phosphorylation	mitochondrial_oxidative	199	-0.4918743818818966
+18hpLenti-GFP-1	18H	GFP	Reactive Oxygen Species Pathway	mitochondrial_oxidative	49	0.070751942395569
+18hpLenti-GFP-2	18H	GFP	Reactive Oxygen Species Pathway	mitochondrial_oxidative	49	-0.02916273326939093
+18hpLenti-GFP-3	18H	GFP	Reactive Oxygen Species Pathway	mitochondrial_oxidative	49	0.036000861568298695
+18hpLenti-Krox20-1	18H	KROX20	Reactive Oxygen Species Pathway	mitochondrial_oxidative	49	-0.004838502970261623
+18hpLenti-Krox20-2	18H	KROX20	Reactive Oxygen Species Pathway	mitochondrial_oxidative	49	0.04958406597645507
+18hpLenti-Krox20-3	18H	KROX20	Reactive Oxygen Species Pathway	mitochondrial_oxidative	49	-0.12233563370067013
+18hpLenti-GFP-1	18H	GFP	Inflammatory Response	innate_neuroimmune	200	0.03671352813930501
+18hpLenti-GFP-2	18H	GFP	Inflammatory Response	innate_neuroimmune	200	0.08383369736012744
+18hpLenti-GFP-3	18H	GFP	Inflammatory Response	innate_neuroimmune	200	-0.2796266181239847
+18hpLenti-Krox20-1	18H	KROX20	Inflammatory Response	innate_neuroimmune	200	0.29939052386764614
+18hpLenti-Krox20-2	18H	KROX20	Inflammatory Response	innate_neuroimmune	200	-0.46777909793037314
+18hpLenti-Krox20-3	18H	KROX20	Inflammatory Response	innate_neuroimmune	200	0.3274679666872794
+18hpLenti-GFP-1	18H	GFP	Complement	innate_neuroimmune	200	0.027068496350090242
+18hpLenti-GFP-2	18H	GFP	Complement	innate_neuroimmune	200	0.07290116334042
+18hpLenti-GFP-3	18H	GFP	Complement	innate_neuroimmune	200	-0.23529444591768864
+18hpLenti-Krox20-1	18H	KROX20	Complement	innate_neuroimmune	200	0.27441766816630625
+18hpLenti-Krox20-2	18H	KROX20	Complement	innate_neuroimmune	200	-0.5087295987583413
+18hpLenti-Krox20-3	18H	KROX20	Complement	innate_neuroimmune	200	0.36963671681921373
+18hpLenti-GFP-1	18H	GFP	Allograft Rejection	adaptive_immune	200	0.06637656149206546
+18hpLenti-GFP-2	18H	GFP	Allograft Rejection	adaptive_immune	200	0.0634098474216394
+18hpLenti-GFP-3	18H	GFP	Allograft Rejection	adaptive_immune	200	-0.1430890939474028
+18hpLenti-Krox20-1	18H	KROX20	Allograft Rejection	adaptive_immune	200	0.14582060468297217
+18hpLenti-Krox20-2	18H	KROX20	Allograft Rejection	adaptive_immune	200	-0.39341015610108576
+18hpLenti-Krox20-3	18H	KROX20	Allograft Rejection	adaptive_immune	200	0.2608922364518112
+18hpLenti-GFP-1	18H	GFP	Interferon Alpha Response	interferon_positive_control	97	0.4567499190546218
+18hpLenti-GFP-2	18H	GFP	Interferon Alpha Response	interferon_positive_control	97	0.512186258079674
+18hpLenti-GFP-3	18H	GFP	Interferon Alpha Response	interferon_positive_control	97	0.2269525903548334
+18hpLenti-Krox20-1	18H	KROX20	Interferon Alpha Response	interferon_positive_control	97	-0.08565516497927307
+18hpLenti-Krox20-2	18H	KROX20	Interferon Alpha Response	interferon_positive_control	97	-0.8472480744363512
+18hpLenti-Krox20-3	18H	KROX20	Interferon Alpha Response	interferon_positive_control	97	-0.26298552807350295
+18hpLenti-GFP-1	18H	GFP	Interferon Gamma Response	interferon_positive_control	199	0.2287235235289995
+18hpLenti-GFP-2	18H	GFP	Interferon Gamma Response	interferon_positive_control	199	0.31462108033997654
+18hpLenti-GFP-3	18H	GFP	Interferon Gamma Response	interferon_positive_control	199	0.05872810732669983
+18hpLenti-Krox20-1	18H	KROX20	Interferon Gamma Response	interferon_positive_control	199	0.05345485322090517
+18hpLenti-Krox20-2	18H	KROX20	Interferon Gamma Response	interferon_positive_control	199	-0.691024506201189
+18hpLenti-Krox20-3	18H	KROX20	Interferon Gamma Response	interferon_positive_control	199	0.03549694178460809
+18hpLenti-GFP-1	18H	GFP	Wound Healing (GO:0042060)	epithelial_barrier_wound	81	0.15992923442946028
+18hpLenti-GFP-2	18H	GFP	Wound Healing (GO:0042060)	epithelial_barrier_wound	81	0.12716916135034778
+18hpLenti-GFP-3	18H	GFP	Wound Healing (GO:0042060)	epithelial_barrier_wound	81	-0.2378487540777596
+18hpLenti-Krox20-1	18H	KROX20	Wound Healing (GO:0042060)	epithelial_barrier_wound	81	0.2159719971665787
+18hpLenti-Krox20-2	18H	KROX20	Wound Healing (GO:0042060)	epithelial_barrier_wound	81	-0.6475328060683699
+18hpLenti-Krox20-3	18H	KROX20	Wound Healing (GO:0042060)	epithelial_barrier_wound	81	0.38231116719974306
+18hpLenti-GFP-1	18H	GFP	Epithelial Cell Migration (GO:0010631)	epithelial_barrier_wound	17	-0.016453099636384815
+18hpLenti-GFP-2	18H	GFP	Epithelial Cell Migration (GO:0010631)	epithelial_barrier_wound	17	0.0049126990860014685
+18hpLenti-GFP-3	18H	GFP	Epithelial Cell Migration (GO:0010631)	epithelial_barrier_wound	17	-0.29846410836757303
+18hpLenti-Krox20-1	18H	KROX20	Epithelial Cell Migration (GO:0010631)	epithelial_barrier_wound	17	0.5452622954741316
+18hpLenti-Krox20-2	18H	KROX20	Epithelial Cell Migration (GO:0010631)	epithelial_barrier_wound	17	-0.5700260369788905
+18hpLenti-Krox20-3	18H	KROX20	Epithelial Cell Migration (GO:0010631)	epithelial_barrier_wound	17	0.3347682504227146
+18hpLenti-GFP-1	18H	GFP	Tight Junction Assembly (GO:0120192)	epithelial_barrier_wound	54	0.0735373742292868
+18hpLenti-GFP-2	18H	GFP	Tight Junction Assembly (GO:0120192)	epithelial_barrier_wound	54	0.10889282062259882
+18hpLenti-GFP-3	18H	GFP	Tight Junction Assembly (GO:0120192)	epithelial_barrier_wound	54	-0.42093214743538265
+18hpLenti-Krox20-1	18H	KROX20	Tight Junction Assembly (GO:0120192)	epithelial_barrier_wound	54	0.3020349276118091
+18hpLenti-Krox20-2	18H	KROX20	Tight Junction Assembly (GO:0120192)	epithelial_barrier_wound	54	-0.415682769307099
+18hpLenti-Krox20-3	18H	KROX20	Tight Junction Assembly (GO:0120192)	epithelial_barrier_wound	54	0.35214979427878684
+18hpLenti-GFP-1	18H	GFP	Protein Secretion (GO:0009306)	secretion_proteostasis_ER	60	0.051769198206502054
+18hpLenti-GFP-2	18H	GFP	Protein Secretion (GO:0009306)	secretion_proteostasis_ER	60	0.20237685320518686
+18hpLenti-GFP-3	18H	GFP	Protein Secretion (GO:0009306)	secretion_proteostasis_ER	60	-0.1426056889506109
+18hpLenti-Krox20-1	18H	KROX20	Protein Secretion (GO:0009306)	secretion_proteostasis_ER	60	0.2036016125091472
+18hpLenti-Krox20-2	18H	KROX20	Protein Secretion (GO:0009306)	secretion_proteostasis_ER	60	-0.6220823313727933
+18hpLenti-Krox20-3	18H	KROX20	Protein Secretion (GO:0009306)	secretion_proteostasis_ER	60	0.306940356402567
+18hpLenti-GFP-1	18H	GFP	Endoplasmic Reticulum to Golgi Vesicle-Mediated Transport (GO:0006888)	secretion_proteostasis_ER	111	0.029932026002964473
+18hpLenti-GFP-2	18H	GFP	Endoplasmic Reticulum to Golgi Vesicle-Mediated Transport (GO:0006888)	secretion_proteostasis_ER	111	-0.012740805765691336
+18hpLenti-GFP-3	18H	GFP	Endoplasmic Reticulum to Golgi Vesicle-Mediated Transport (GO:0006888)	secretion_proteostasis_ER	111	-0.31651776585141655
+18hpLenti-Krox20-1	18H	KROX20	Endoplasmic Reticulum to Golgi Vesicle-Mediated Transport (GO:0006888)	secretion_proteostasis_ER	111	0.4201330535145545
+18hpLenti-Krox20-2	18H	KROX20	Endoplasmic Reticulum to Golgi Vesicle-Mediated Transport (GO:0006888)	secretion_proteostasis_ER	111	-0.5274347476425006
+18hpLenti-Krox20-3	18H	KROX20	Endoplasmic Reticulum to Golgi Vesicle-Mediated Transport (GO:0006888)	secretion_proteostasis_ER	111	0.4066282397420912
+18hpLenti-GFP-1	18H	GFP	Response to Endoplasmic Reticulum Stress (GO:0034976)	secretion_proteostasis_ER	195	0.012826076392543136
+18hpLenti-GFP-2	18H	GFP	Response to Endoplasmic Reticulum Stress (GO:0034976)	secretion_proteostasis_ER	195	0.043285516420661266
+18hpLenti-GFP-3	18H	GFP	Response to Endoplasmic Reticulum Stress (GO:0034976)	secretion_proteostasis_ER	195	-0.3451442862961108
+18hpLenti-Krox20-1	18H	KROX20	Response to Endoplasmic Reticulum Stress (GO:0034976)	secretion_proteostasis_ER	195	0.3682043936870093
+18hpLenti-Krox20-2	18H	KROX20	Response to Endoplasmic Reticulum Stress (GO:0034976)	secretion_proteostasis_ER	195	-0.5356991718101666
+18hpLenti-Krox20-3	18H	KROX20	Response to Endoplasmic Reticulum Stress (GO:0034976)	secretion_proteostasis_ER	195	0.45652747160606344
+18hpLenti-GFP-1	18H	GFP	Lipid Biosynthetic Process (GO:0008610)	lipid_metabolism	94	0.3162297365417939
+18hpLenti-GFP-2	18H	GFP	Lipid Biosynthetic Process (GO:0008610)	lipid_metabolism	94	0.407813512457268
+18hpLenti-GFP-3	18H	GFP	Lipid Biosynthetic Process (GO:0008610)	lipid_metabolism	94	0.00852902471031377
+18hpLenti-Krox20-1	18H	KROX20	Lipid Biosynthetic Process (GO:0008610)	lipid_metabolism	94	0.03409547866313184
+18hpLenti-Krox20-2	18H	KROX20	Lipid Biosynthetic Process (GO:0008610)	lipid_metabolism	94	-0.8224817754153373
+18hpLenti-Krox20-3	18H	KROX20	Lipid Biosynthetic Process (GO:0008610)	lipid_metabolism	94	0.05581402304282935
+18hpLenti-GFP-1	18H	GFP	Lipid Transport (GO:0006869)	lipid_metabolism	113	-0.01795346015615949
+18hpLenti-GFP-2	18H	GFP	Lipid Transport (GO:0006869)	lipid_metabolism	113	-0.005003548926243567
+18hpLenti-GFP-3	18H	GFP	Lipid Transport (GO:0006869)	lipid_metabolism	113	-0.35286762774907343
+18hpLenti-Krox20-1	18H	KROX20	Lipid Transport (GO:0006869)	lipid_metabolism	113	0.3177084346433714
+18hpLenti-Krox20-2	18H	KROX20	Lipid Transport (GO:0006869)	lipid_metabolism	113	-0.2927542382361628
+18hpLenti-Krox20-3	18H	KROX20	Lipid Transport (GO:0006869)	lipid_metabolism	113	0.3508704404242664
+18hpLenti-GFP-1	18H	GFP	Fatty Acid Beta-Oxidation (GO:0006635)	lipid_metabolism	48	0.2191035465611633
+18hpLenti-GFP-2	18H	GFP	Fatty Acid Beta-Oxidation (GO:0006635)	lipid_metabolism	48	0.08912362287529646
+18hpLenti-GFP-3	18H	GFP	Fatty Acid Beta-Oxidation (GO:0006635)	lipid_metabolism	48	0.09126639481685161
+18hpLenti-Krox20-1	18H	KROX20	Fatty Acid Beta-Oxidation (GO:0006635)	lipid_metabolism	48	-0.0840606431534121
+18hpLenti-Krox20-2	18H	KROX20	Fatty Acid Beta-Oxidation (GO:0006635)	lipid_metabolism	48	-0.25934445923315325
+18hpLenti-Krox20-3	18H	KROX20	Fatty Acid Beta-Oxidation (GO:0006635)	lipid_metabolism	48	-0.05608846186674477
+18hpLenti-GFP-1	18H	GFP	Mitochondrial Respiratory Chain Complex Assembly (GO:0033108)	mitochondrial_oxidative	90	0.3476251654093313
+18hpLenti-GFP-2	18H	GFP	Mitochondrial Respiratory Chain Complex Assembly (GO:0033108)	mitochondrial_oxidative	90	0.1676061791542427
+18hpLenti-GFP-3	18H	GFP	Mitochondrial Respiratory Chain Complex Assembly (GO:0033108)	mitochondrial_oxidative	90	0.5541145571915153
+18hpLenti-Krox20-1	18H	KROX20	Mitochondrial Respiratory Chain Complex Assembly (GO:0033108)	mitochondrial_oxidative	90	-0.5106176347208138
+18hpLenti-Krox20-2	18H	KROX20	Mitochondrial Respiratory Chain Complex Assembly (GO:0033108)	mitochondrial_oxidative	90	0.052613536217485546
+18hpLenti-Krox20-3	18H	KROX20	Mitochondrial Respiratory Chain Complex Assembly (GO:0033108)	mitochondrial_oxidative	90	-0.6113418032517577
+18hpLenti-GFP-1	18H	GFP	Cellular Response to Oxidative Stress (GO:0034599)	mitochondrial_oxidative	121	0.16448438324590745
+18hpLenti-GFP-2	18H	GFP	Cellular Response to Oxidative Stress (GO:0034599)	mitochondrial_oxidative	121	0.18444461688480968
+18hpLenti-GFP-3	18H	GFP	Cellular Response to Oxidative Stress (GO:0034599)	mitochondrial_oxidative	121	-0.15534154084579513
+18hpLenti-Krox20-1	18H	KROX20	Cellular Response to Oxidative Stress (GO:0034599)	mitochondrial_oxidative	121	0.19309723818453475
+18hpLenti-Krox20-2	18H	KROX20	Cellular Response to Oxidative Stress (GO:0034599)	mitochondrial_oxidative	121	-0.5598793752262098
+18hpLenti-Krox20-3	18H	KROX20	Cellular Response to Oxidative Stress (GO:0034599)	mitochondrial_oxidative	121	0.17319467775674988
+18hpLenti-GFP-1	18H	GFP	Macrophage Activation (GO:0042116)	innate_neuroimmune	35	0.24596464294153203
+18hpLenti-GFP-2	18H	GFP	Macrophage Activation (GO:0042116)	innate_neuroimmune	35	0.20130794800449178
+18hpLenti-GFP-3	18H	GFP	Macrophage Activation (GO:0042116)	innate_neuroimmune	35	-0.06691831347945598
+18hpLenti-Krox20-1	18H	KROX20	Macrophage Activation (GO:0042116)	innate_neuroimmune	35	0.006966611351201002
+18hpLenti-Krox20-2	18H	KROX20	Macrophage Activation (GO:0042116)	innate_neuroimmune	35	-0.4864007877447324
+18hpLenti-Krox20-3	18H	KROX20	Macrophage Activation (GO:0042116)	innate_neuroimmune	35	0.09907989892696485
+18hpLenti-GFP-1	18H	GFP	Positive Regulation of Neuroinflammatory Response (GO:0150078)	innate_neuroimmune	12	0.2652790542623817
+18hpLenti-GFP-2	18H	GFP	Positive Regulation of Neuroinflammatory Response (GO:0150078)	innate_neuroimmune	12	0.3462748182661962
+18hpLenti-GFP-3	18H	GFP	Positive Regulation of Neuroinflammatory Response (GO:0150078)	innate_neuroimmune	12	0.01297017182422761
+18hpLenti-Krox20-1	18H	KROX20	Positive Regulation of Neuroinflammatory Response (GO:0150078)	innate_neuroimmune	12	0.008045946203068562
+18hpLenti-Krox20-2	18H	KROX20	Positive Regulation of Neuroinflammatory Response (GO:0150078)	innate_neuroimmune	12	-0.30944659062246765
+18hpLenti-Krox20-3	18H	KROX20	Positive Regulation of Neuroinflammatory Response (GO:0150078)	innate_neuroimmune	12	-0.3231233999334108
+18hpLenti-GFP-1	18H	GFP	T Cell Activation (GO:0042110)	adaptive_immune	114	0.06864919499019327
+18hpLenti-GFP-2	18H	GFP	T Cell Activation (GO:0042110)	adaptive_immune	114	0.09588251608159239
+18hpLenti-GFP-3	18H	GFP	T Cell Activation (GO:0042110)	adaptive_immune	114	-0.3155555495153771
+18hpLenti-Krox20-1	18H	KROX20	T Cell Activation (GO:0042110)	adaptive_immune	114	0.30716915143245943
+18hpLenti-Krox20-2	18H	KROX20	T Cell Activation (GO:0042110)	adaptive_immune	114	-0.656002827986536
+18hpLenti-Krox20-3	18H	KROX20	T Cell Activation (GO:0042110)	adaptive_immune	114	0.49985751499766967
+18hpLenti-GFP-1	18H	GFP	B Cell Activation (GO:0042113)	adaptive_immune	95	0.03220803985378433
+18hpLenti-GFP-2	18H	GFP	B Cell Activation (GO:0042113)	adaptive_immune	95	-0.010618257484125598
+18hpLenti-GFP-3	18H	GFP	B Cell Activation (GO:0042113)	adaptive_immune	95	-0.2693645723586485
+18hpLenti-Krox20-1	18H	KROX20	B Cell Activation (GO:0042113)	adaptive_immune	95	0.3584236809937571
+18hpLenti-Krox20-2	18H	KROX20	B Cell Activation (GO:0042113)	adaptive_immune	95	-0.4862624253930135
+18hpLenti-Krox20-3	18H	KROX20	B Cell Activation (GO:0042113)	adaptive_immune	95	0.37561353438824735
+18hpLenti-GFP-1	18H	GFP	Sensory Perception of Pain (GO:0019233)	sensory_neuron_injury	21	-0.033288546077094944
+18hpLenti-GFP-2	18H	GFP	Sensory Perception of Pain (GO:0019233)	sensory_neuron_injury	21	-0.1758215131364126
+18hpLenti-GFP-3	18H	GFP	Sensory Perception of Pain (GO:0019233)	sensory_neuron_injury	21	0.12577392568275286
+18hpLenti-Krox20-1	18H	KROX20	Sensory Perception of Pain (GO:0019233)	sensory_neuron_injury	21	0.07990064653736957
+18hpLenti-Krox20-2	18H	KROX20	Sensory Perception of Pain (GO:0019233)	sensory_neuron_injury	21	-0.3044455369823479
+18hpLenti-Krox20-3	18H	KROX20	Sensory Perception of Pain (GO:0019233)	sensory_neuron_injury	21	0.30788102397573575
+18hpLenti-GFP-1	18H	GFP	Response to Axon Injury (GO:0048678)	sensory_neuron_injury	18	0.33717867029104565
+18hpLenti-GFP-2	18H	GFP	Response to Axon Injury (GO:0048678)	sensory_neuron_injury	18	0.4440995961147236
+18hpLenti-GFP-3	18H	GFP	Response to Axon Injury (GO:0048678)	sensory_neuron_injury	18	-0.058456568300478406
+18hpLenti-Krox20-1	18H	KROX20	Response to Axon Injury (GO:0048678)	sensory_neuron_injury	18	0.09564281468126357
+18hpLenti-Krox20-2	18H	KROX20	Response to Axon Injury (GO:0048678)	sensory_neuron_injury	18	-0.8704022572481492
+18hpLenti-Krox20-3	18H	KROX20	Response to Axon Injury (GO:0048678)	sensory_neuron_injury	18	0.05193774446159401
+18hpLenti-GFP-1	18H	GFP	Neuron Apoptotic Process (GO:0051402)	sensory_neuron_injury	22	0.13017375162120234
+18hpLenti-GFP-2	18H	GFP	Neuron Apoptotic Process (GO:0051402)	sensory_neuron_injury	22	0.11061471670166556
+18hpLenti-GFP-3	18H	GFP	Neuron Apoptotic Process (GO:0051402)	sensory_neuron_injury	22	-0.06311407206441264
+18hpLenti-Krox20-1	18H	KROX20	Neuron Apoptotic Process (GO:0051402)	sensory_neuron_injury	22	0.2108115897869782
+18hpLenti-Krox20-2	18H	KROX20	Neuron Apoptotic Process (GO:0051402)	sensory_neuron_injury	22	-0.657643467199487
+18hpLenti-Krox20-3	18H	KROX20	Neuron Apoptotic Process (GO:0051402)	sensory_neuron_injury	22	0.2691574811540604
+42hpLenti-GFP-1	42H	GFP	Apical Junction	epithelial_barrier_wound	197	-0.14328659433889723
+42hpLenti-GFP-2	42H	GFP	Apical Junction	epithelial_barrier_wound	197	0.007589623857693396
+42hpLenti-GFP-3	42H	GFP	Apical Junction	epithelial_barrier_wound	197	-0.7327380143073507
+42hpLenti-Krox20-1	42H	KROX20	Apical Junction	epithelial_barrier_wound	197	0.39630680371881444
+42hpLenti-Krox20-2	42H	KROX20	Apical Junction	epithelial_barrier_wound	197	0.21425345151620254
+42hpLenti-Krox20-3	42H	KROX20	Apical Junction	epithelial_barrier_wound	197	0.25787472955353624
+42hpLenti-GFP-1	42H	GFP	Epithelial Mesenchymal Transition	epithelial_barrier_wound	200	-0.2559863910828874
+42hpLenti-GFP-2	42H	GFP	Epithelial Mesenchymal Transition	epithelial_barrier_wound	200	-0.14339305642903818
+42hpLenti-GFP-3	42H	GFP	Epithelial Mesenchymal Transition	epithelial_barrier_wound	200	-0.6057289673602803
+42hpLenti-Krox20-1	42H	KROX20	Epithelial Mesenchymal Transition	epithelial_barrier_wound	200	0.4509529941618617
+42hpLenti-Krox20-2	42H	KROX20	Epithelial Mesenchymal Transition	epithelial_barrier_wound	200	0.25978583778735287
+42hpLenti-Krox20-3	42H	KROX20	Epithelial Mesenchymal Transition	epithelial_barrier_wound	200	0.2943695829229916
+42hpLenti-GFP-1	42H	GFP	Protein Secretion	secretion_proteostasis_ER	95	-0.13592814437004297
+42hpLenti-GFP-2	42H	GFP	Protein Secretion	secretion_proteostasis_ER	95	-0.21246564318817657
+42hpLenti-GFP-3	42H	GFP	Protein Secretion	secretion_proteostasis_ER	95	-0.7975935242278247
+42hpLenti-Krox20-1	42H	KROX20	Protein Secretion	secretion_proteostasis_ER	95	0.5144161257253451
+42hpLenti-Krox20-2	42H	KROX20	Protein Secretion	secretion_proteostasis_ER	95	0.2824291224178478
+42hpLenti-Krox20-3	42H	KROX20	Protein Secretion	secretion_proteostasis_ER	95	0.34914206364284806
+42hpLenti-GFP-1	42H	GFP	Unfolded Protein Response	secretion_proteostasis_ER	112	0.1187642454104506
+42hpLenti-GFP-2	42H	GFP	Unfolded Protein Response	secretion_proteostasis_ER	112	0.06904665216021263
+42hpLenti-GFP-3	42H	GFP	Unfolded Protein Response	secretion_proteostasis_ER	112	-0.3899967882230339
+42hpLenti-Krox20-1	42H	KROX20	Unfolded Protein Response	secretion_proteostasis_ER	112	0.13171719171875493
+42hpLenti-Krox20-2	42H	KROX20	Unfolded Protein Response	secretion_proteostasis_ER	112	-0.0032300502987896917
+42hpLenti-Krox20-3	42H	KROX20	Unfolded Protein Response	secretion_proteostasis_ER	112	0.07369874923240827
+42hpLenti-GFP-1	42H	GFP	Fatty Acid Metabolism	lipid_metabolism	156	-0.12507282196215594
+42hpLenti-GFP-2	42H	GFP	Fatty Acid Metabolism	lipid_metabolism	156	-0.08589152555634019
+42hpLenti-GFP-3	42H	GFP	Fatty Acid Metabolism	lipid_metabolism	156	-0.3284958425233484
+42hpLenti-Krox20-1	42H	KROX20	Fatty Acid Metabolism	lipid_metabolism	156	0.22188187873301216
+42hpLenti-Krox20-2	42H	KROX20	Fatty Acid Metabolism	lipid_metabolism	156	0.13020845649744908
+42hpLenti-Krox20-3	42H	KROX20	Fatty Acid Metabolism	lipid_metabolism	156	0.18736985481138435
+42hpLenti-GFP-1	42H	GFP	Oxidative Phosphorylation	mitochondrial_oxidative	199	-0.387212759522823
+42hpLenti-GFP-2	42H	GFP	Oxidative Phosphorylation	mitochondrial_oxidative	199	-0.2504509896629639
+42hpLenti-GFP-3	42H	GFP	Oxidative Phosphorylation	mitochondrial_oxidative	199	-0.0012994384091243017
+42hpLenti-Krox20-1	42H	KROX20	Oxidative Phosphorylation	mitochondrial_oxidative	199	0.18917717509629337
+42hpLenti-Krox20-2	42H	KROX20	Oxidative Phosphorylation	mitochondrial_oxidative	199	0.20233101139977555
+42hpLenti-Krox20-3	42H	KROX20	Oxidative Phosphorylation	mitochondrial_oxidative	199	0.24745500109884358
+42hpLenti-GFP-1	42H	GFP	Reactive Oxygen Species Pathway	mitochondrial_oxidative	49	0.2828437450315515
+42hpLenti-GFP-2	42H	GFP	Reactive Oxygen Species Pathway	mitochondrial_oxidative	49	0.31170424045590917
+42hpLenti-GFP-3	42H	GFP	Reactive Oxygen Species Pathway	mitochondrial_oxidative	49	0.172718371256164
+42hpLenti-Krox20-1	42H	KROX20	Reactive Oxygen Species Pathway	mitochondrial_oxidative	49	-0.23192067389464766
+42hpLenti-Krox20-2	42H	KROX20	Reactive Oxygen Species Pathway	mitochondrial_oxidative	49	-0.28962672484902097
+42hpLenti-Krox20-3	42H	KROX20	Reactive Oxygen Species Pathway	mitochondrial_oxidative	49	-0.24571895799995572
+42hpLenti-GFP-1	42H	GFP	Inflammatory Response	innate_neuroimmune	200	-0.24274101860039307
+42hpLenti-GFP-2	42H	GFP	Inflammatory Response	innate_neuroimmune	200	-0.1775567201308859
+42hpLenti-GFP-3	42H	GFP	Inflammatory Response	innate_neuroimmune	200	-0.5639593769214046
+42hpLenti-Krox20-1	42H	KROX20	Inflammatory Response	innate_neuroimmune	200	0.438184610170437
+42hpLenti-Krox20-2	42H	KROX20	Inflammatory Response	innate_neuroimmune	200	0.24004795356285108
+42hpLenti-Krox20-3	42H	KROX20	Inflammatory Response	innate_neuroimmune	200	0.3060245519193954
+42hpLenti-GFP-1	42H	GFP	Complement	innate_neuroimmune	200	-0.23354535659242545
+42hpLenti-GFP-2	42H	GFP	Complement	innate_neuroimmune	200	-0.12643403760451408
+42hpLenti-GFP-3	42H	GFP	Complement	innate_neuroimmune	200	-0.5391195387052802
+42hpLenti-Krox20-1	42H	KROX20	Complement	innate_neuroimmune	200	0.3915974413253078
+42hpLenti-Krox20-2	42H	KROX20	Complement	innate_neuroimmune	200	0.18505602520332723
+42hpLenti-Krox20-3	42H	KROX20	Complement	innate_neuroimmune	200	0.32244546637358407
+42hpLenti-GFP-1	42H	GFP	Allograft Rejection	adaptive_immune	200	-0.34763299393966196
+42hpLenti-GFP-2	42H	GFP	Allograft Rejection	adaptive_immune	200	-0.25435879660942706
+42hpLenti-GFP-3	42H	GFP	Allograft Rejection	adaptive_immune	200	-0.5998871786016883
+42hpLenti-Krox20-1	42H	KROX20	Allograft Rejection	adaptive_immune	200	0.45756014220675884
+42hpLenti-Krox20-2	42H	KROX20	Allograft Rejection	adaptive_immune	200	0.3859079888503542
+42hpLenti-Krox20-3	42H	KROX20	Allograft Rejection	adaptive_immune	200	0.3584108380936649
+42hpLenti-GFP-1	42H	GFP	Interferon Alpha Response	interferon_positive_control	97	0.14716746856138455
+42hpLenti-GFP-2	42H	GFP	Interferon Alpha Response	interferon_positive_control	97	0.15066248775778224
+42hpLenti-GFP-3	42H	GFP	Interferon Alpha Response	interferon_positive_control	97	-0.2136107090412056
+42hpLenti-Krox20-1	42H	KROX20	Interferon Alpha Response	interferon_positive_control	97	0.03757357904099423
+42hpLenti-Krox20-2	42H	KROX20	Interferon Alpha Response	interferon_positive_control	97	-0.07486218809785888
+42hpLenti-Krox20-3	42H	KROX20	Interferon Alpha Response	interferon_positive_control	97	-0.04693063822109688
+42hpLenti-GFP-1	42H	GFP	Interferon Gamma Response	interferon_positive_control	199	-0.002706424981957949
+42hpLenti-GFP-2	42H	GFP	Interferon Gamma Response	interferon_positive_control	199	-0.015112656778645837
+42hpLenti-GFP-3	42H	GFP	Interferon Gamma Response	interferon_positive_control	199	-0.40543824352755664
+42hpLenti-Krox20-1	42H	KROX20	Interferon Gamma Response	interferon_positive_control	199	0.21671655292895453
+42hpLenti-Krox20-2	42H	KROX20	Interferon Gamma Response	interferon_positive_control	199	0.06500315272070374
+42hpLenti-Krox20-3	42H	KROX20	Interferon Gamma Response	interferon_positive_control	199	0.14153761963850242
+42hpLenti-GFP-1	42H	GFP	Wound Healing (GO:0042060)	epithelial_barrier_wound	81	-0.22745200745213937
+42hpLenti-GFP-2	42H	GFP	Wound Healing (GO:0042060)	epithelial_barrier_wound	81	-0.10315489965710291
+42hpLenti-GFP-3	42H	GFP	Wound Healing (GO:0042060)	epithelial_barrier_wound	81	-0.6854502298928019
+42hpLenti-Krox20-1	42H	KROX20	Wound Healing (GO:0042060)	epithelial_barrier_wound	81	0.3877621656374168
+42hpLenti-Krox20-2	42H	KROX20	Wound Healing (GO:0042060)	epithelial_barrier_wound	81	0.2866521584780868
+42hpLenti-Krox20-3	42H	KROX20	Wound Healing (GO:0042060)	epithelial_barrier_wound	81	0.34164281288653964
+42hpLenti-GFP-1	42H	GFP	Epithelial Cell Migration (GO:0010631)	epithelial_barrier_wound	17	-0.008442519140135015
+42hpLenti-GFP-2	42H	GFP	Epithelial Cell Migration (GO:0010631)	epithelial_barrier_wound	17	0.09147444380374849
+42hpLenti-GFP-3	42H	GFP	Epithelial Cell Migration (GO:0010631)	epithelial_barrier_wound	17	-0.6649785599038919
+42hpLenti-Krox20-1	42H	KROX20	Epithelial Cell Migration (GO:0010631)	epithelial_barrier_wound	17	0.1907557908733415
+42hpLenti-Krox20-2	42H	KROX20	Epithelial Cell Migration (GO:0010631)	epithelial_barrier_wound	17	0.09444445951552131
+42hpLenti-Krox20-3	42H	KROX20	Epithelial Cell Migration (GO:0010631)	epithelial_barrier_wound	17	0.2967463848514092
+42hpLenti-GFP-1	42H	GFP	Tight Junction Assembly (GO:0120192)	epithelial_barrier_wound	54	-0.47216467150366015
+42hpLenti-GFP-2	42H	GFP	Tight Junction Assembly (GO:0120192)	epithelial_barrier_wound	54	-0.4318438946225883
+42hpLenti-GFP-3	42H	GFP	Tight Junction Assembly (GO:0120192)	epithelial_barrier_wound	54	-0.8806197159705147
+42hpLenti-Krox20-1	42H	KROX20	Tight Junction Assembly (GO:0120192)	epithelial_barrier_wound	54	0.6960215334845038
+42hpLenti-Krox20-2	42H	KROX20	Tight Junction Assembly (GO:0120192)	epithelial_barrier_wound	54	0.48924265619484963
+42hpLenti-Krox20-3	42H	KROX20	Tight Junction Assembly (GO:0120192)	epithelial_barrier_wound	54	0.5993640924174071
+42hpLenti-GFP-1	42H	GFP	Protein Secretion (GO:0009306)	secretion_proteostasis_ER	60	-0.18324992993885994
+42hpLenti-GFP-2	42H	GFP	Protein Secretion (GO:0009306)	secretion_proteostasis_ER	60	-0.14870603541539126
+42hpLenti-GFP-3	42H	GFP	Protein Secretion (GO:0009306)	secretion_proteostasis_ER	60	-0.49643836907942346
+42hpLenti-Krox20-1	42H	KROX20	Protein Secretion (GO:0009306)	secretion_proteostasis_ER	60	0.35293651570693746
+42hpLenti-Krox20-2	42H	KROX20	Protein Secretion (GO:0009306)	secretion_proteostasis_ER	60	0.27914215303118484
+42hpLenti-Krox20-3	42H	KROX20	Protein Secretion (GO:0009306)	secretion_proteostasis_ER	60	0.1963156656955548
+42hpLenti-GFP-1	42H	GFP	Endoplasmic Reticulum to Golgi Vesicle-Mediated Transport (GO:0006888)	secretion_proteostasis_ER	111	-0.10211199911761813
+42hpLenti-GFP-2	42H	GFP	Endoplasmic Reticulum to Golgi Vesicle-Mediated Transport (GO:0006888)	secretion_proteostasis_ER	111	-0.09921164808736808
+42hpLenti-GFP-3	42H	GFP	Endoplasmic Reticulum to Golgi Vesicle-Mediated Transport (GO:0006888)	secretion_proteostasis_ER	111	-0.6262542898128463
+42hpLenti-Krox20-1	42H	KROX20	Endoplasmic Reticulum to Golgi Vesicle-Mediated Transport (GO:0006888)	secretion_proteostasis_ER	111	0.3441027405288158
+42hpLenti-Krox20-2	42H	KROX20	Endoplasmic Reticulum to Golgi Vesicle-Mediated Transport (GO:0006888)	secretion_proteostasis_ER	111	0.23068999537169912
+42hpLenti-Krox20-3	42H	KROX20	Endoplasmic Reticulum to Golgi Vesicle-Mediated Transport (GO:0006888)	secretion_proteostasis_ER	111	0.2527852011173163
+42hpLenti-GFP-1	42H	GFP	Response to Endoplasmic Reticulum Stress (GO:0034976)	secretion_proteostasis_ER	195	-0.08179787908506841
+42hpLenti-GFP-2	42H	GFP	Response to Endoplasmic Reticulum Stress (GO:0034976)	secretion_proteostasis_ER	195	-0.017800767402004074
+42hpLenti-GFP-3	42H	GFP	Response to Endoplasmic Reticulum Stress (GO:0034976)	secretion_proteostasis_ER	195	-0.5703733324749923
+42hpLenti-Krox20-1	42H	KROX20	Response to Endoplasmic Reticulum Stress (GO:0034976)	secretion_proteostasis_ER	195	0.32461622582971794
+42hpLenti-Krox20-2	42H	KROX20	Response to Endoplasmic Reticulum Stress (GO:0034976)	secretion_proteostasis_ER	195	0.12859103465634106
+42hpLenti-Krox20-3	42H	KROX20	Response to Endoplasmic Reticulum Stress (GO:0034976)	secretion_proteostasis_ER	195	0.21676471847600604
+42hpLenti-GFP-1	42H	GFP	Lipid Biosynthetic Process (GO:0008610)	lipid_metabolism	94	-0.22051603817904283
+42hpLenti-GFP-2	42H	GFP	Lipid Biosynthetic Process (GO:0008610)	lipid_metabolism	94	-0.14160133319209336
+42hpLenti-GFP-3	42H	GFP	Lipid Biosynthetic Process (GO:0008610)	lipid_metabolism	94	-0.6119842165039076
+42hpLenti-Krox20-1	42H	KROX20	Lipid Biosynthetic Process (GO:0008610)	lipid_metabolism	94	0.46918328387797165
+42hpLenti-Krox20-2	42H	KROX20	Lipid Biosynthetic Process (GO:0008610)	lipid_metabolism	94	0.22030851221750514
+42hpLenti-Krox20-3	42H	KROX20	Lipid Biosynthetic Process (GO:0008610)	lipid_metabolism	94	0.28460979177956686
+42hpLenti-GFP-1	42H	GFP	Lipid Transport (GO:0006869)	lipid_metabolism	113	-0.30642848190160926
+42hpLenti-GFP-2	42H	GFP	Lipid Transport (GO:0006869)	lipid_metabolism	113	-0.2967578057050338
+42hpLenti-GFP-3	42H	GFP	Lipid Transport (GO:0006869)	lipid_metabolism	113	-0.7248075207448699
+42hpLenti-Krox20-1	42H	KROX20	Lipid Transport (GO:0006869)	lipid_metabolism	113	0.5428298179519103
+42hpLenti-Krox20-2	42H	KROX20	Lipid Transport (GO:0006869)	lipid_metabolism	113	0.368073295580071
+42hpLenti-Krox20-3	42H	KROX20	Lipid Transport (GO:0006869)	lipid_metabolism	113	0.41709069481953265
+42hpLenti-GFP-1	42H	GFP	Fatty Acid Beta-Oxidation (GO:0006635)	lipid_metabolism	48	-0.400326506291712
+42hpLenti-GFP-2	42H	GFP	Fatty Acid Beta-Oxidation (GO:0006635)	lipid_metabolism	48	-0.35290525389101646
+42hpLenti-GFP-3	42H	GFP	Fatty Acid Beta-Oxidation (GO:0006635)	lipid_metabolism	48	-0.4278978004878972
+42hpLenti-Krox20-1	42H	KROX20	Fatty Acid Beta-Oxidation (GO:0006635)	lipid_metabolism	48	0.5170528151149104
+42hpLenti-Krox20-2	42H	KROX20	Fatty Acid Beta-Oxidation (GO:0006635)	lipid_metabolism	48	0.3348442192954477
+42hpLenti-Krox20-3	42H	KROX20	Fatty Acid Beta-Oxidation (GO:0006635)	lipid_metabolism	48	0.32923252626026617
+42hpLenti-GFP-1	42H	GFP	Mitochondrial Respiratory Chain Complex Assembly (GO:0033108)	mitochondrial_oxidative	90	-0.24749510759648252
+42hpLenti-GFP-2	42H	GFP	Mitochondrial Respiratory Chain Complex Assembly (GO:0033108)	mitochondrial_oxidative	90	-0.30468064030099823
+42hpLenti-GFP-3	42H	GFP	Mitochondrial Respiratory Chain Complex Assembly (GO:0033108)	mitochondrial_oxidative	90	0.13802717666962327
+42hpLenti-Krox20-1	42H	KROX20	Mitochondrial Respiratory Chain Complex Assembly (GO:0033108)	mitochondrial_oxidative	90	0.08440946817394088
+42hpLenti-Krox20-2	42H	KROX20	Mitochondrial Respiratory Chain Complex Assembly (GO:0033108)	mitochondrial_oxidative	90	0.10373693888565916
+42hpLenti-Krox20-3	42H	KROX20	Mitochondrial Respiratory Chain Complex Assembly (GO:0033108)	mitochondrial_oxidative	90	0.22600216416826371
+42hpLenti-GFP-1	42H	GFP	Cellular Response to Oxidative Stress (GO:0034599)	mitochondrial_oxidative	121	-0.007037478075664662
+42hpLenti-GFP-2	42H	GFP	Cellular Response to Oxidative Stress (GO:0034599)	mitochondrial_oxidative	121	0.09206550420219682
+42hpLenti-GFP-3	42H	GFP	Cellular Response to Oxidative Stress (GO:0034599)	mitochondrial_oxidative	121	-0.4023539777740751
+42hpLenti-Krox20-1	42H	KROX20	Cellular Response to Oxidative Stress (GO:0034599)	mitochondrial_oxidative	121	0.20440114879192808
+42hpLenti-Krox20-2	42H	KROX20	Cellular Response to Oxidative Stress (GO:0034599)	mitochondrial_oxidative	121	0.03641158534800587
+42hpLenti-Krox20-3	42H	KROX20	Cellular Response to Oxidative Stress (GO:0034599)	mitochondrial_oxidative	121	0.07651321750761003
+42hpLenti-GFP-1	42H	GFP	Macrophage Activation (GO:0042116)	innate_neuroimmune	35	-0.39477634170952297
+42hpLenti-GFP-2	42H	GFP	Macrophage Activation (GO:0042116)	innate_neuroimmune	35	-0.2905575620669316
+42hpLenti-GFP-3	42H	GFP	Macrophage Activation (GO:0042116)	innate_neuroimmune	35	-0.7883154584583412
+42hpLenti-Krox20-1	42H	KROX20	Macrophage Activation (GO:0042116)	innate_neuroimmune	35	0.5703258030516161
+42hpLenti-Krox20-2	42H	KROX20	Macrophage Activation (GO:0042116)	innate_neuroimmune	35	0.3801757762957987
+42hpLenti-Krox20-3	42H	KROX20	Macrophage Activation (GO:0042116)	innate_neuroimmune	35	0.5231477828873808
+42hpLenti-GFP-1	42H	GFP	Positive Regulation of Neuroinflammatory Response (GO:0150078)	innate_neuroimmune	12	-0.4187296909232973
+42hpLenti-GFP-2	42H	GFP	Positive Regulation of Neuroinflammatory Response (GO:0150078)	innate_neuroimmune	12	-0.39789501890706985
+42hpLenti-GFP-3	42H	GFP	Positive Regulation of Neuroinflammatory Response (GO:0150078)	innate_neuroimmune	12	-0.5145640731294358
+42hpLenti-Krox20-1	42H	KROX20	Positive Regulation of Neuroinflammatory Response (GO:0150078)	innate_neuroimmune	12	0.49330313613211585
+42hpLenti-Krox20-2	42H	KROX20	Positive Regulation of Neuroinflammatory Response (GO:0150078)	innate_neuroimmune	12	0.41225792057600485
+42hpLenti-Krox20-3	42H	KROX20	Positive Regulation of Neuroinflammatory Response (GO:0150078)	innate_neuroimmune	12	0.42562772625168277
+42hpLenti-GFP-1	42H	GFP	T Cell Activation (GO:0042110)	adaptive_immune	114	-0.3536614973966305
+42hpLenti-GFP-2	42H	GFP	T Cell Activation (GO:0042110)	adaptive_immune	114	-0.21076062945081778
+42hpLenti-GFP-3	42H	GFP	T Cell Activation (GO:0042110)	adaptive_immune	114	-0.7396787072854788
+42hpLenti-Krox20-1	42H	KROX20	T Cell Activation (GO:0042110)	adaptive_immune	114	0.5044011748144093
+42hpLenti-Krox20-2	42H	KROX20	T Cell Activation (GO:0042110)	adaptive_immune	114	0.3636740825135575
+42hpLenti-Krox20-3	42H	KROX20	T Cell Activation (GO:0042110)	adaptive_immune	114	0.43602557680496024
+42hpLenti-GFP-1	42H	GFP	B Cell Activation (GO:0042113)	adaptive_immune	95	-0.2845678234359473
+42hpLenti-GFP-2	42H	GFP	B Cell Activation (GO:0042113)	adaptive_immune	95	-0.3351823426170918
+42hpLenti-GFP-3	42H	GFP	B Cell Activation (GO:0042113)	adaptive_immune	95	-0.702448620639905
+42hpLenti-Krox20-1	42H	KROX20	B Cell Activation (GO:0042113)	adaptive_immune	95	0.4751136713662926
+42hpLenti-Krox20-2	42H	KROX20	B Cell Activation (GO:0042113)	adaptive_immune	95	0.3519078582360779
+42hpLenti-Krox20-3	42H	KROX20	B Cell Activation (GO:0042113)	adaptive_immune	95	0.4951772570905725
+42hpLenti-GFP-1	42H	GFP	Sensory Perception of Pain (GO:0019233)	sensory_neuron_injury	21	-0.18873189319749564
+42hpLenti-GFP-2	42H	GFP	Sensory Perception of Pain (GO:0019233)	sensory_neuron_injury	21	-0.4658358514163376
+42hpLenti-GFP-3	42H	GFP	Sensory Perception of Pain (GO:0019233)	sensory_neuron_injury	21	-0.4998556305127658
+42hpLenti-Krox20-1	42H	KROX20	Sensory Perception of Pain (GO:0019233)	sensory_neuron_injury	21	0.498410679504951
+42hpLenti-Krox20-2	42H	KROX20	Sensory Perception of Pain (GO:0019233)	sensory_neuron_injury	21	0.29445380471003973
+42hpLenti-Krox20-3	42H	KROX20	Sensory Perception of Pain (GO:0019233)	sensory_neuron_injury	21	0.36155889091160676
+42hpLenti-GFP-1	42H	GFP	Response to Axon Injury (GO:0048678)	sensory_neuron_injury	18	-0.18465081567493574
+42hpLenti-GFP-2	42H	GFP	Response to Axon Injury (GO:0048678)	sensory_neuron_injury	18	-0.16024282440888607
+42hpLenti-GFP-3	42H	GFP	Response to Axon Injury (GO:0048678)	sensory_neuron_injury	18	-0.48976829123594784
+42hpLenti-Krox20-1	42H	KROX20	Response to Axon Injury (GO:0048678)	sensory_neuron_injury	18	0.21203608754764608
+42hpLenti-Krox20-2	42H	KROX20	Response to Axon Injury (GO:0048678)	sensory_neuron_injury	18	0.21696329725287228
+42hpLenti-Krox20-3	42H	KROX20	Response to Axon Injury (GO:0048678)	sensory_neuron_injury	18	0.40566254651925165
+42hpLenti-GFP-1	42H	GFP	Neuron Apoptotic Process (GO:0051402)	sensory_neuron_injury	22	-0.19567945784127289
+42hpLenti-GFP-2	42H	GFP	Neuron Apoptotic Process (GO:0051402)	sensory_neuron_injury	22	-0.16492594735511706
+42hpLenti-GFP-3	42H	GFP	Neuron Apoptotic Process (GO:0051402)	sensory_neuron_injury	22	-0.5434868853105889
+42hpLenti-Krox20-1	42H	KROX20	Neuron Apoptotic Process (GO:0051402)	sensory_neuron_injury	22	0.48476035655206123
+42hpLenti-Krox20-2	42H	KROX20	Neuron Apoptotic Process (GO:0051402)	sensory_neuron_injury	22	0.10175034744625036
+42hpLenti-Krox20-3	42H	KROX20	Neuron Apoptotic Process (GO:0051402)	sensory_neuron_injury	22	0.31758158650867185
+66hpLenti-GFP-1	66H	GFP	Apical Junction	epithelial_barrier_wound	197	-0.8575243139619834
+66hpLenti-GFP-2	66H	GFP	Apical Junction	epithelial_barrier_wound	197	0.12834470105415988
+66hpLenti-GFP-3	66H	GFP	Apical Junction	epithelial_barrier_wound	197	0.09486604576420539
+66hpLenti-Krox20-1	66H	KROX20	Apical Junction	epithelial_barrier_wound	197	0.25335759746490394
+66hpLenti-Krox20-2	66H	KROX20	Apical Junction	epithelial_barrier_wound	197	0.12686598943715108
+66hpLenti-Krox20-3	66H	KROX20	Apical Junction	epithelial_barrier_wound	197	0.25408998024156265
+66hpLenti-GFP-1	66H	GFP	Epithelial Mesenchymal Transition	epithelial_barrier_wound	200	-0.8814752009423921
+66hpLenti-GFP-2	66H	GFP	Epithelial Mesenchymal Transition	epithelial_barrier_wound	200	-0.08102882585810113
+66hpLenti-GFP-3	66H	GFP	Epithelial Mesenchymal Transition	epithelial_barrier_wound	200	-0.1110768585749398
+66hpLenti-Krox20-1	66H	KROX20	Epithelial Mesenchymal Transition	epithelial_barrier_wound	200	0.3761051441110431
+66hpLenti-Krox20-2	66H	KROX20	Epithelial Mesenchymal Transition	epithelial_barrier_wound	200	0.27761675263014124
+66hpLenti-Krox20-3	66H	KROX20	Epithelial Mesenchymal Transition	epithelial_barrier_wound	200	0.4198589886342483
+66hpLenti-GFP-1	66H	GFP	Protein Secretion	secretion_proteostasis_ER	95	-1.0265373747724198
+66hpLenti-GFP-2	66H	GFP	Protein Secretion	secretion_proteostasis_ER	95	0.42621760138087916
+66hpLenti-GFP-3	66H	GFP	Protein Secretion	secretion_proteostasis_ER	95	0.4006766180942546
+66hpLenti-Krox20-1	66H	KROX20	Protein Secretion	secretion_proteostasis_ER	95	0.06704264332934905
+66hpLenti-Krox20-2	66H	KROX20	Protein Secretion	secretion_proteostasis_ER	95	0.050712423849499345
+66hpLenti-Krox20-3	66H	KROX20	Protein Secretion	secretion_proteostasis_ER	95	0.08188808811843616
+66hpLenti-GFP-1	66H	GFP	Unfolded Protein Response	secretion_proteostasis_ER	112	-0.6260687493761744
+66hpLenti-GFP-2	66H	GFP	Unfolded Protein Response	secretion_proteostasis_ER	112	0.5063067197454985
+66hpLenti-GFP-3	66H	GFP	Unfolded Protein Response	secretion_proteostasis_ER	112	0.4685230352119308
+66hpLenti-Krox20-1	66H	KROX20	Unfolded Protein Response	secretion_proteostasis_ER	112	-0.10752371705618015
+66hpLenti-Krox20-2	66H	KROX20	Unfolded Protein Response	secretion_proteostasis_ER	112	-0.1709910944815392
+66hpLenti-Krox20-3	66H	KROX20	Unfolded Protein Response	secretion_proteostasis_ER	112	-0.07024619404353438
+66hpLenti-GFP-1	66H	GFP	Fatty Acid Metabolism	lipid_metabolism	156	-0.4815402181397701
+66hpLenti-GFP-2	66H	GFP	Fatty Acid Metabolism	lipid_metabolism	156	0.1054937049122086
+66hpLenti-GFP-3	66H	GFP	Fatty Acid Metabolism	lipid_metabolism	156	0.1549991750167396
+66hpLenti-Krox20-1	66H	KROX20	Fatty Acid Metabolism	lipid_metabolism	156	0.059733831921465655
+66hpLenti-Krox20-2	66H	KROX20	Fatty Acid Metabolism	lipid_metabolism	156	0.060256924442619895
+66hpLenti-Krox20-3	66H	KROX20	Fatty Acid Metabolism	lipid_metabolism	156	0.10105658184673603
+66hpLenti-GFP-1	66H	GFP	Oxidative Phosphorylation	mitochondrial_oxidative	199	-0.010913362759589328
+66hpLenti-GFP-2	66H	GFP	Oxidative Phosphorylation	mitochondrial_oxidative	199	-0.15204234696134145
+66hpLenti-GFP-3	66H	GFP	Oxidative Phosphorylation	mitochondrial_oxidative	199	-0.10805403075534514
+66hpLenti-Krox20-1	66H	KROX20	Oxidative Phosphorylation	mitochondrial_oxidative	199	0.007519126989088171
+66hpLenti-Krox20-2	66H	KROX20	Oxidative Phosphorylation	mitochondrial_oxidative	199	0.11041021844143217
+66hpLenti-Krox20-3	66H	KROX20	Oxidative Phosphorylation	mitochondrial_oxidative	199	0.15308039504575358
+66hpLenti-GFP-1	66H	GFP	Reactive Oxygen Species Pathway	mitochondrial_oxidative	49	0.033835274308314615
+66hpLenti-GFP-2	66H	GFP	Reactive Oxygen Species Pathway	mitochondrial_oxidative	49	0.3216464951683369
+66hpLenti-GFP-3	66H	GFP	Reactive Oxygen Species Pathway	mitochondrial_oxidative	49	0.29302347692419706
+66hpLenti-Krox20-1	66H	KROX20	Reactive Oxygen Species Pathway	mitochondrial_oxidative	49	-0.1936866854673796
+66hpLenti-Krox20-2	66H	KROX20	Reactive Oxygen Species Pathway	mitochondrial_oxidative	49	-0.2618606488437092
+66hpLenti-Krox20-3	66H	KROX20	Reactive Oxygen Species Pathway	mitochondrial_oxidative	49	-0.1929579120897594
+66hpLenti-GFP-1	66H	GFP	Inflammatory Response	innate_neuroimmune	200	-0.7524907123929411
+66hpLenti-GFP-2	66H	GFP	Inflammatory Response	innate_neuroimmune	200	-0.01828801205818181
+66hpLenti-GFP-3	66H	GFP	Inflammatory Response	innate_neuroimmune	200	-0.010424909481596741
+66hpLenti-Krox20-1	66H	KROX20	Inflammatory Response	innate_neuroimmune	200	0.2972144446697741
+66hpLenti-Krox20-2	66H	KROX20	Inflammatory Response	innate_neuroimmune	200	0.14727697299148326
+66hpLenti-Krox20-3	66H	KROX20	Inflammatory Response	innate_neuroimmune	200	0.33671221627146214
+66hpLenti-GFP-1	66H	GFP	Complement	innate_neuroimmune	200	-0.7439338884027338
+66hpLenti-GFP-2	66H	GFP	Complement	innate_neuroimmune	200	0.05963560978424533
+66hpLenti-GFP-3	66H	GFP	Complement	innate_neuroimmune	200	0.04314653026265356
+66hpLenti-Krox20-1	66H	KROX20	Complement	innate_neuroimmune	200	0.1972267113499253
+66hpLenti-Krox20-2	66H	KROX20	Complement	innate_neuroimmune	200	0.1344914831470555
+66hpLenti-Krox20-3	66H	KROX20	Complement	innate_neuroimmune	200	0.30943355385885396
+66hpLenti-GFP-1	66H	GFP	Allograft Rejection	adaptive_immune	200	-0.6910049954996863
+66hpLenti-GFP-2	66H	GFP	Allograft Rejection	adaptive_immune	200	-0.08823429807548022
+66hpLenti-GFP-3	66H	GFP	Allograft Rejection	adaptive_immune	200	-0.08243263443700248
+66hpLenti-Krox20-1	66H	KROX20	Allograft Rejection	adaptive_immune	200	0.2494134024343068
+66hpLenti-Krox20-2	66H	KROX20	Allograft Rejection	adaptive_immune	200	0.2771806335527884
+66hpLenti-Krox20-3	66H	KROX20	Allograft Rejection	adaptive_immune	200	0.33507789202507454
+66hpLenti-GFP-1	66H	GFP	Interferon Alpha Response	interferon_positive_control	97	-0.26360516808121626
+66hpLenti-GFP-2	66H	GFP	Interferon Alpha Response	interferon_positive_control	97	0.5479798471134132
+66hpLenti-GFP-3	66H	GFP	Interferon Alpha Response	interferon_positive_control	97	0.5783234111101133
+66hpLenti-Krox20-1	66H	KROX20	Interferon Alpha Response	interferon_positive_control	97	-0.26928834688064174
+66hpLenti-Krox20-2	66H	KROX20	Interferon Alpha Response	interferon_positive_control	97	-0.3930430851420283
+66hpLenti-Krox20-3	66H	KROX20	Interferon Alpha Response	interferon_positive_control	97	-0.20036665811963592
+66hpLenti-GFP-1	66H	GFP	Interferon Gamma Response	interferon_positive_control	199	-0.4719533040972293
+66hpLenti-GFP-2	66H	GFP	Interferon Gamma Response	interferon_positive_control	199	0.30923125850445926
+66hpLenti-GFP-3	66H	GFP	Interferon Gamma Response	interferon_positive_control	199	0.2883820546309389
+66hpLenti-Krox20-1	66H	KROX20	Interferon Gamma Response	interferon_positive_control	199	-0.0301917644634882
+66hpLenti-Krox20-2	66H	KROX20	Interferon Gamma Response	interferon_positive_control	199	-0.12276292314891196
+66hpLenti-Krox20-3	66H	KROX20	Interferon Gamma Response	interferon_positive_control	199	0.027294678574232654
+66hpLenti-GFP-1	66H	GFP	Wound Healing (GO:0042060)	epithelial_barrier_wound	81	-0.9238079396660933
+66hpLenti-GFP-2	66H	GFP	Wound Healing (GO:0042060)	epithelial_barrier_wound	81	0.06936597756531201
+66hpLenti-GFP-3	66H	GFP	Wound Healing (GO:0042060)	epithelial_barrier_wound	81	0.05000312871446971
+66hpLenti-Krox20-1	66H	KROX20	Wound Healing (GO:0042060)	epithelial_barrier_wound	81	0.3111748954930021
+66hpLenti-Krox20-2	66H	KROX20	Wound Healing (GO:0042060)	epithelial_barrier_wound	81	0.13659325602526848
+66hpLenti-Krox20-3	66H	KROX20	Wound Healing (GO:0042060)	epithelial_barrier_wound	81	0.3566706818680423
+66hpLenti-GFP-1	66H	GFP	Epithelial Cell Migration (GO:0010631)	epithelial_barrier_wound	17	-0.8110192556424441
+66hpLenti-GFP-2	66H	GFP	Epithelial Cell Migration (GO:0010631)	epithelial_barrier_wound	17	0.29192376319348073
+66hpLenti-GFP-3	66H	GFP	Epithelial Cell Migration (GO:0010631)	epithelial_barrier_wound	17	0.20492153359777956
+66hpLenti-Krox20-1	66H	KROX20	Epithelial Cell Migration (GO:0010631)	epithelial_barrier_wound	17	0.14906559388901916
+66hpLenti-Krox20-2	66H	KROX20	Epithelial Cell Migration (GO:0010631)	epithelial_barrier_wound	17	-0.08557371159045325
+66hpLenti-Krox20-3	66H	KROX20	Epithelial Cell Migration (GO:0010631)	epithelial_barrier_wound	17	0.2506820765526195
+66hpLenti-GFP-1	66H	GFP	Tight Junction Assembly (GO:0120192)	epithelial_barrier_wound	54	-0.9066555537577234
+66hpLenti-GFP-2	66H	GFP	Tight Junction Assembly (GO:0120192)	epithelial_barrier_wound	54	-0.13622554968772096
+66hpLenti-GFP-3	66H	GFP	Tight Junction Assembly (GO:0120192)	epithelial_barrier_wound	54	-0.12219510410528439
+66hpLenti-Krox20-1	66H	KROX20	Tight Junction Assembly (GO:0120192)	epithelial_barrier_wound	54	0.42075745783995827
+66hpLenti-Krox20-2	66H	KROX20	Tight Junction Assembly (GO:0120192)	epithelial_barrier_wound	54	0.34572446822768704
+66hpLenti-Krox20-3	66H	KROX20	Tight Junction Assembly (GO:0120192)	epithelial_barrier_wound	54	0.3985942814830846
+66hpLenti-GFP-1	66H	GFP	Protein Secretion (GO:0009306)	secretion_proteostasis_ER	60	-0.743456100527842
+66hpLenti-GFP-2	66H	GFP	Protein Secretion (GO:0009306)	secretion_proteostasis_ER	60	0.10748899771193722
+66hpLenti-GFP-3	66H	GFP	Protein Secretion (GO:0009306)	secretion_proteostasis_ER	60	0.14307929775631661
+66hpLenti-Krox20-1	66H	KROX20	Protein Secretion (GO:0009306)	secretion_proteostasis_ER	60	0.23332111953831
+66hpLenti-Krox20-2	66H	KROX20	Protein Secretion (GO:0009306)	secretion_proteostasis_ER	60	0.026008147474064502
+66hpLenti-Krox20-3	66H	KROX20	Protein Secretion (GO:0009306)	secretion_proteostasis_ER	60	0.23355853804721363
+66hpLenti-GFP-1	66H	GFP	Endoplasmic Reticulum to Golgi Vesicle-Mediated Transport (GO:0006888)	secretion_proteostasis_ER	111	-0.8113564684418368
+66hpLenti-GFP-2	66H	GFP	Endoplasmic Reticulum to Golgi Vesicle-Mediated Transport (GO:0006888)	secretion_proteostasis_ER	111	0.3184776120357791
+66hpLenti-GFP-3	66H	GFP	Endoplasmic Reticulum to Golgi Vesicle-Mediated Transport (GO:0006888)	secretion_proteostasis_ER	111	0.29344856552194554
+66hpLenti-Krox20-1	66H	KROX20	Endoplasmic Reticulum to Golgi Vesicle-Mediated Transport (GO:0006888)	secretion_proteostasis_ER	111	0.07942870585607993
+66hpLenti-Krox20-2	66H	KROX20	Endoplasmic Reticulum to Golgi Vesicle-Mediated Transport (GO:0006888)	secretion_proteostasis_ER	111	-0.008100110461553971
+66hpLenti-Krox20-3	66H	KROX20	Endoplasmic Reticulum to Golgi Vesicle-Mediated Transport (GO:0006888)	secretion_proteostasis_ER	111	0.12810169548958444
+66hpLenti-GFP-1	66H	GFP	Response to Endoplasmic Reticulum Stress (GO:0034976)	secretion_proteostasis_ER	195	-0.785248763109113
+66hpLenti-GFP-2	66H	GFP	Response to Endoplasmic Reticulum Stress (GO:0034976)	secretion_proteostasis_ER	195	0.2776668859879532
+66hpLenti-GFP-3	66H	GFP	Response to Endoplasmic Reticulum Stress (GO:0034976)	secretion_proteostasis_ER	195	0.23599742785564923
+66hpLenti-Krox20-1	66H	KROX20	Response to Endoplasmic Reticulum Stress (GO:0034976)	secretion_proteostasis_ER	195	0.12940867692579217
+66hpLenti-Krox20-2	66H	KROX20	Response to Endoplasmic Reticulum Stress (GO:0034976)	secretion_proteostasis_ER	195	0.022297070654339224
+66hpLenti-Krox20-3	66H	KROX20	Response to Endoplasmic Reticulum Stress (GO:0034976)	secretion_proteostasis_ER	195	0.1198787016853795
+66hpLenti-GFP-1	66H	GFP	Lipid Biosynthetic Process (GO:0008610)	lipid_metabolism	94	-0.705032192533324
+66hpLenti-GFP-2	66H	GFP	Lipid Biosynthetic Process (GO:0008610)	lipid_metabolism	94	0.14268927446690038
+66hpLenti-GFP-3	66H	GFP	Lipid Biosynthetic Process (GO:0008610)	lipid_metabolism	94	0.10223999107505007
+66hpLenti-Krox20-1	66H	KROX20	Lipid Biosynthetic Process (GO:0008610)	lipid_metabolism	94	0.178611774563485
+66hpLenti-Krox20-2	66H	KROX20	Lipid Biosynthetic Process (GO:0008610)	lipid_metabolism	94	0.05302628287415288
+66hpLenti-Krox20-3	66H	KROX20	Lipid Biosynthetic Process (GO:0008610)	lipid_metabolism	94	0.2284648695537354
+66hpLenti-GFP-1	66H	GFP	Lipid Transport (GO:0006869)	lipid_metabolism	113	-0.8827670498622588
+66hpLenti-GFP-2	66H	GFP	Lipid Transport (GO:0006869)	lipid_metabolism	113	0.019910018734879045
+66hpLenti-GFP-3	66H	GFP	Lipid Transport (GO:0006869)	lipid_metabolism	113	0.02273413365314172
+66hpLenti-Krox20-1	66H	KROX20	Lipid Transport (GO:0006869)	lipid_metabolism	113	0.30771977413692664
+66hpLenti-Krox20-2	66H	KROX20	Lipid Transport (GO:0006869)	lipid_metabolism	113	0.14407590509439117
+66hpLenti-Krox20-3	66H	KROX20	Lipid Transport (GO:0006869)	lipid_metabolism	113	0.3883272182429208
+66hpLenti-GFP-1	66H	GFP	Fatty Acid Beta-Oxidation (GO:0006635)	lipid_metabolism	48	-0.6165442180003353
+66hpLenti-GFP-2	66H	GFP	Fatty Acid Beta-Oxidation (GO:0006635)	lipid_metabolism	48	-0.0922904738117835
+66hpLenti-GFP-3	66H	GFP	Fatty Acid Beta-Oxidation (GO:0006635)	lipid_metabolism	48	-0.0394514586421986
+66hpLenti-Krox20-1	66H	KROX20	Fatty Acid Beta-Oxidation (GO:0006635)	lipid_metabolism	48	0.16808242622358818
+66hpLenti-Krox20-2	66H	KROX20	Fatty Acid Beta-Oxidation (GO:0006635)	lipid_metabolism	48	0.2758553484009229
+66hpLenti-Krox20-3	66H	KROX20	Fatty Acid Beta-Oxidation (GO:0006635)	lipid_metabolism	48	0.3043483758298047
+66hpLenti-GFP-1	66H	GFP	Mitochondrial Respiratory Chain Complex Assembly (GO:0033108)	mitochondrial_oxidative	90	0.1851010832024388
+66hpLenti-GFP-2	66H	GFP	Mitochondrial Respiratory Chain Complex Assembly (GO:0033108)	mitochondrial_oxidative	90	-0.13375742805378982
+66hpLenti-GFP-3	66H	GFP	Mitochondrial Respiratory Chain Complex Assembly (GO:0033108)	mitochondrial_oxidative	90	-0.10048057140150658
+66hpLenti-Krox20-1	66H	KROX20	Mitochondrial Respiratory Chain Complex Assembly (GO:0033108)	mitochondrial_oxidative	90	-0.06003207112711384
+66hpLenti-Krox20-2	66H	KROX20	Mitochondrial Respiratory Chain Complex Assembly (GO:0033108)	mitochondrial_oxidative	90	0.1406408531449748
+66hpLenti-Krox20-3	66H	KROX20	Mitochondrial Respiratory Chain Complex Assembly (GO:0033108)	mitochondrial_oxidative	90	-0.03147186576500515
+66hpLenti-GFP-1	66H	GFP	Cellular Response to Oxidative Stress (GO:0034599)	mitochondrial_oxidative	121	-0.5861472471845219
+66hpLenti-GFP-2	66H	GFP	Cellular Response to Oxidative Stress (GO:0034599)	mitochondrial_oxidative	121	0.4099872946392046
+66hpLenti-GFP-3	66H	GFP	Cellular Response to Oxidative Stress (GO:0034599)	mitochondrial_oxidative	121	0.3508333760203374
+66hpLenti-Krox20-1	66H	KROX20	Cellular Response to Oxidative Stress (GO:0034599)	mitochondrial_oxidative	121	-0.012303452126246306
+66hpLenti-Krox20-2	66H	KROX20	Cellular Response to Oxidative Stress (GO:0034599)	mitochondrial_oxidative	121	-0.16289477968098148
+66hpLenti-Krox20-3	66H	KROX20	Cellular Response to Oxidative Stress (GO:0034599)	mitochondrial_oxidative	121	0.0005248083322063788
+66hpLenti-GFP-1	66H	GFP	Macrophage Activation (GO:0042116)	innate_neuroimmune	35	-0.8179013386883539
+66hpLenti-GFP-2	66H	GFP	Macrophage Activation (GO:0042116)	innate_neuroimmune	35	-0.3518044162281593
+66hpLenti-GFP-3	66H	GFP	Macrophage Activation (GO:0042116)	innate_neuroimmune	35	-0.21087884552409308
+66hpLenti-Krox20-1	66H	KROX20	Macrophage Activation (GO:0042116)	innate_neuroimmune	35	0.40502016083144843
+66hpLenti-Krox20-2	66H	KROX20	Macrophage Activation (GO:0042116)	innate_neuroimmune	35	0.41361629791506455
+66hpLenti-Krox20-3	66H	KROX20	Macrophage Activation (GO:0042116)	innate_neuroimmune	35	0.5619481416940921
+66hpLenti-GFP-1	66H	GFP	Positive Regulation of Neuroinflammatory Response (GO:0150078)	innate_neuroimmune	12	-0.6046094951679283
+66hpLenti-GFP-2	66H	GFP	Positive Regulation of Neuroinflammatory Response (GO:0150078)	innate_neuroimmune	12	-0.3957345086465806
+66hpLenti-GFP-3	66H	GFP	Positive Regulation of Neuroinflammatory Response (GO:0150078)	innate_neuroimmune	12	-0.3442681923597391
+66hpLenti-Krox20-1	66H	KROX20	Positive Regulation of Neuroinflammatory Response (GO:0150078)	innate_neuroimmune	12	0.4251604073440416
+66hpLenti-Krox20-2	66H	KROX20	Positive Regulation of Neuroinflammatory Response (GO:0150078)	innate_neuroimmune	12	0.43234930003600325
+66hpLenti-Krox20-3	66H	KROX20	Positive Regulation of Neuroinflammatory Response (GO:0150078)	innate_neuroimmune	12	0.4871024887942021
+66hpLenti-GFP-1	66H	GFP	T Cell Activation (GO:0042110)	adaptive_immune	114	-0.9010208009860657
+66hpLenti-GFP-2	66H	GFP	T Cell Activation (GO:0042110)	adaptive_immune	114	-0.11530038036254675
+66hpLenti-GFP-3	66H	GFP	T Cell Activation (GO:0042110)	adaptive_immune	114	-0.13922025832024737
+66hpLenti-Krox20-1	66H	KROX20	T Cell Activation (GO:0042110)	adaptive_immune	114	0.3618908912147001
+66hpLenti-Krox20-2	66H	KROX20	T Cell Activation (GO:0042110)	adaptive_immune	114	0.30516967679588386
+66hpLenti-Krox20-3	66H	KROX20	T Cell Activation (GO:0042110)	adaptive_immune	114	0.4884808716582769
+66hpLenti-GFP-1	66H	GFP	B Cell Activation (GO:0042113)	adaptive_immune	95	-0.8878160935802394
+66hpLenti-GFP-2	66H	GFP	B Cell Activation (GO:0042113)	adaptive_immune	95	-0.06383180392781572
+66hpLenti-GFP-3	66H	GFP	B Cell Activation (GO:0042113)	adaptive_immune	95	-0.132999545372821
+66hpLenti-Krox20-1	66H	KROX20	B Cell Activation (GO:0042113)	adaptive_immune	95	0.31990060114193486
+66hpLenti-Krox20-2	66H	KROX20	B Cell Activation (GO:0042113)	adaptive_immune	95	0.34337672432013744
+66hpLenti-Krox20-3	66H	KROX20	B Cell Activation (GO:0042113)	adaptive_immune	95	0.421370117418804
+66hpLenti-GFP-1	66H	GFP	Sensory Perception of Pain (GO:0019233)	sensory_neuron_injury	21	-0.7166956591233622
+66hpLenti-GFP-2	66H	GFP	Sensory Perception of Pain (GO:0019233)	sensory_neuron_injury	21	-0.4206540443361887
+66hpLenti-GFP-3	66H	GFP	Sensory Perception of Pain (GO:0019233)	sensory_neuron_injury	21	-0.3766261123846488
+66hpLenti-Krox20-1	66H	KROX20	Sensory Perception of Pain (GO:0019233)	sensory_neuron_injury	21	0.4854156852263406
+66hpLenti-Krox20-2	66H	KROX20	Sensory Perception of Pain (GO:0019233)	sensory_neuron_injury	21	0.4915796564152927
+66hpLenti-Krox20-3	66H	KROX20	Sensory Perception of Pain (GO:0019233)	sensory_neuron_injury	21	0.5369804742025649
+66hpLenti-GFP-1	66H	GFP	Response to Axon Injury (GO:0048678)	sensory_neuron_injury	18	-0.835520291997208
+66hpLenti-GFP-2	66H	GFP	Response to Axon Injury (GO:0048678)	sensory_neuron_injury	18	-0.09624480557315211
+66hpLenti-GFP-3	66H	GFP	Response to Axon Injury (GO:0048678)	sensory_neuron_injury	18	-0.11925472751974615
+66hpLenti-Krox20-1	66H	KROX20	Response to Axon Injury (GO:0048678)	sensory_neuron_injury	18	0.45513150435222877
+66hpLenti-Krox20-2	66H	KROX20	Response to Axon Injury (GO:0048678)	sensory_neuron_injury	18	0.18982594445799972
+66hpLenti-Krox20-3	66H	KROX20	Response to Axon Injury (GO:0048678)	sensory_neuron_injury	18	0.40606237627987685
+66hpLenti-GFP-1	66H	GFP	Neuron Apoptotic Process (GO:0051402)	sensory_neuron_injury	22	-0.8195472715276271
+66hpLenti-GFP-2	66H	GFP	Neuron Apoptotic Process (GO:0051402)	sensory_neuron_injury	22	0.11793328184159685
+66hpLenti-GFP-3	66H	GFP	Neuron Apoptotic Process (GO:0051402)	sensory_neuron_injury	22	0.14735272001235258
+66hpLenti-Krox20-1	66H	KROX20	Neuron Apoptotic Process (GO:0051402)	sensory_neuron_injury	22	0.23268651964850762
+66hpLenti-Krox20-2	66H	KROX20	Neuron Apoptotic Process (GO:0051402)	sensory_neuron_injury	22	0.005432500070538083
+66hpLenti-Krox20-3	66H	KROX20	Neuron Apoptotic Process (GO:0051402)	sensory_neuron_injury	22	0.31614224995463286

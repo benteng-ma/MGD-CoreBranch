@@ -1,0 +1,90 @@
+{
+  "numpy": "2.5.1",
+  "fit_checks": [
+    {
+      "run": "Full",
+      "design_rank": 4,
+      "constant_count": 1492,
+      "min_se_variable": 6.306288493100116e-06
+    },
+    {
+      "run": "C1",
+      "design_rank": 4,
+      "constant_count": 1581,
+      "min_se_variable": 7.358667502863674e-06
+    },
+    {
+      "run": "C2",
+      "design_rank": 4,
+      "constant_count": 1648,
+      "min_se_variable": 7.141499214407347e-06
+    },
+    {
+      "run": "C3",
+      "design_rank": 4,
+      "constant_count": 1556,
+      "min_se_variable": 7.439790708095028e-06
+    },
+    {
+      "run": "C4",
+      "design_rank": 4,
+      "constant_count": 1592,
+      "min_se_variable": 7.000544898259401e-06
+    },
+    {
+      "run": "C5",
+      "design_rank": 4,
+      "constant_count": 1554,
+      "min_se_variable": 6.80920068516716e-06
+    },
+    {
+      "run": "C6",
+      "design_rank": 4,
+      "constant_count": 1545,
+      "min_se_variable": 6.551710736220714e-06
+    },
+    {
+      "run": "M1",
+      "design_rank": 4,
+      "constant_count": 1569,
+      "min_se_variable": 7.182901786866124e-06
+    },
+    {
+      "run": "M2",
+      "design_rank": 4,
+      "constant_count": 1563,
+      "min_se_variable": 7.047703018216532e-06
+    },
+    {
+      "run": "M3",
+      "design_rank": 4,
+      "constant_count": 1590,
+      "min_se_variable": 6.7324630435870965e-06
+    },
+    {
+      "run": "M4",
+      "design_rank": 4,
+      "constant_count": 1561,
+      "min_se_variable": 7.160692005150335e-06
+    },
+    {
+      "run": "M5",
+      "design_rank": 4,
+      "constant_count": 1606,
+      "min_se_variable": 6.873055070166527e-06
+    },
+    {
+      "run": "M6",
+      "design_rank": 4,
+      "constant_count": 1625,
+      "min_se_variable": 3.536296466302574e-05
+    }
+  ],
+  "full_cohort": {
+    "max_abs_error_constant_t": 0.0,
+    "min_t_constant": 0.689138300797988,
+    "max_t_constant": 0.689138300797988,
+    "max_abs_error_nonconstant_t": 0.0,
+    "nonconstant_t_error_gt_1e_minus_10": 0
+  }
+}

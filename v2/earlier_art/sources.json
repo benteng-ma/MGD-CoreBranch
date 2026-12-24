@@ -1,0 +1,38 @@
+{
+  "archive": "Supplementary_Results_04.zip",
+  "archive_sha256": "c58582f326ed47986a864b33310f5e41b9492d79337bbbf17e0f9ea4d6c092b3",
+  "files": [
+    {
+      "archive_entry": "derived_tables/tables_v3/MGD_DUAL_AXIS_COORDINATES_V3_2026-09-01.tsv",
+      "sha256": "2e3c37188ec0b59db4ed5f9a442477a0310aa390ac385c841e4fdfced89ca1f7"
+    },
+    {
+      "archive_entry": "derived_tables/tables_v3/MGD_DUAL_AXIS_CLASS_PROFILES_V3_2026-09-01.tsv",
+      "sha256": "d2ab64bdb10945bcaa6709ae93766389b9c5fb763c507d327e51744594221702"
+    },
+    {
+      "archive_entry": "derived_tables/tables_v3/MGD_PRIMARY_PROFILE_PAIRWISE_V3_2026-09-01.tsv",
+      "sha256": "766098a3039b24f1f7a125375c71cef4448e27178f07153590921af54bd57b63"
+    },
+    {
+      "archive_entry": "derived_tables/tables_v3/MGD_PRIMARY_AXIS_BOOTSTRAP_COORDINATES_V3_2026-09-01.tsv",
+      "sha256": "656699a0d36852f25b06f8141241919b80ab9142a0640afca84db437d6e142e2"
+    },
+    {
+      "archive_entry": "derived_tables/tables_v3/MGD_PRIMARY_BOOTSTRAP_GATE_SUMMARY_V3_2026-09-01.tsv",
+      "sha256": "256249c3a335376b6a9aed1afe68cac21bc30025ff395a433bf2ceb60cd45aa7"
+    },
+    {
+      "archive_entry": "derived_tables/tables_v3/MGD_PRIMARY_LOO_INFLUENCE_V3_2026-09-01.tsv",
+      "sha256": "8d3ffd5929a75d97568fab25a4f62a1fdf59a5db7b560e309f12c3d336228876"
+    },
+    {
+      "archive_entry": "descriptive_audit/tables/two_axis_resample_ranks.tsv",
+      "sha256": "fd169003c3a2656b6d8d4f7ab7cc4a954ce03e4ba60d53d3991914a57c170244"
+    },
+    {
+      "archive_entry": "descriptive_audit/tables/class_omission_ranks.tsv",
+      "sha256": "1123ba4946419594c380fbbe43163a4ae76248ed73950409f1cfdeb362f5ba6e"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "clinical_qc_files_sha256": {
+    "loo_terms.tsv": "5dc65cb7cf2151ea580c8be7269238178652c82b0ae4755382b98784e85fbd86",
+    "loo_ranks.tsv": "72e0495f0034a24bcac2d04da474e98b19f31394fc65dad6585da88f4df27820",
+    "loo_classes.tsv": "c561ba677de363733e377beca8d4e6ea26bfde5c74e6c7ab7440c10e7d5fde9d",
+    "loo_fits.tsv": "96e89b56ae70c7907913de4a4edb9408c6d6ff54a2a760d450e1c6d0ca2f7f37"
+  },
+  "full_rows_sha256": {
+    "full_classes.tsv": "aaac4e024dac53934028b8e0c055e44693e1d5c092ac0b512102e8887eed5cc7",
+    "full_fits.tsv": "2be724ccc746899c0aaeff0f391b1ceec908cd364ede7e788481d3331dc13fb9",
+    "full_ranks.tsv": "6a6fc1b2411d67c0cdcf27e5c72c0ecc3c7ef6419a567bb5ff93340a6de18296",
+    "full_terms.tsv": "0e2169efdc371960f3c87d4503a858d9306c64a4eb0ce1bcc73cd69d232b3bb9"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "Python": "3.13.11",
+  "numpy": "2.3.5",
+  "pandas": "2.3.3",
+  "Matplotlib": "3.10.8",
+  "Pillow": "12.0.0",
+  "font": "arial.ttf",
+  "font_sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+  "files": {
+    "Figure_8.pdf": "ca52525592d741eddf47b6b095c697e5b73da996962a5c49108d2ca8a75ee191",
+    "Figure_8.png": "6966873044d73087dc50075591e05d5d8910a34924e2f97b6a417dc69721acc8",
+    "Figure_8.svg": "8b4406be112d33b996c8e610ae104e4a4f4421838adc69058595871bc24f8ba7",
+    "Figure_8.tiff": "8e6cc6cd28ed448ad92251cd3942ee6c2c9f3f3fa902340270d2c39e7aad593e"
+  }
+}

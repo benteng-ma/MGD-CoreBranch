@@ -1,0 +1,3 @@
+analysis	spearman_rho	pvalue	leave_one_sample_out_min_rho	leave_one_sample_out_max_rho	sample_count
+all_samples	0.9071207430340558	2.0736991664353693e-07	0.8897058823529412	0.948529411764706	18
+within_time_by_vector_residuals	0.9628482972136224	1.62399434830459e-10			18

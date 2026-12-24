@@ -1,0 +1,2 @@
+run	omitted_group	n_control	n_mgd	genes	genes_q_lt_0_05	min_gene_q	constant_genes	min_constant_t	max_constant_t	ranked_genes	tied_fraction	terms	defense_axis	epithelial_fate_axis
+Full	None	6	6	19593	0	1.0	1492	0.0	0.0	18101	0.0014916302966686557	30	0.2769116613940882	0.38497267379168715

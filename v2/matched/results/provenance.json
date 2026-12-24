@@ -1,0 +1,29 @@
+{
+  "seed": 20260831,
+  "draws": 10000,
+  "rank_tolerance": 1e-10,
+  "python": "3.13.11",
+  "numpy": "2.3.5",
+  "rng": "numpy.random.default_rng/PCG64",
+  "scripts": {
+    "matched_resampling.py": "6e4ad09fceeea3a262153336c8afec9d6d0ca057e2c0f43e3d2887f4e7fa5119"
+  },
+  "input_sha256": {
+    "MGD_DUAL_AXIS_CLASS_PROFILES_V3_2026-09-01.tsv": "d2ab64bdb10945bcaa6709ae93766389b9c5fb763c507d327e51744594221702",
+    "MGD_DUAL_AXIS_COORDINATES_V3_2026-09-01.tsv": "2e3c37188ec0b59db4ed5f9a442477a0310aa390ac385c841e4fdfced89ca1f7",
+    "MGD_PRIMARY_PROFILE_PAIRWISE_V3_2026-09-01.tsv": "766098a3039b24f1f7a125375c71cef4448e27178f07153590921af54bd57b63",
+    "MGD_PRIMARY_TERM_EFFECTS_V3_2026-09-01.tsv": "a25a81e835a21b88aa1e0190563ad6dd488f2396c535c1e58ca1a50c00a6bd40",
+    "observed_distances.tsv": "1dfea33d7e1bd838ff8feb86c1382902dce77f53e3682f37abb62ab6529090a9"
+  },
+  "results_sha256": {
+    "baseline_checks.tsv": "3685381da28c68114b386f1a4ac4965225bcfd66a15ec4219206f4a80a0ffc27",
+    "draw_ranks.tsv": "32f98fd355c53586776595f7f268ce73813a52501d97096bd24501ec22ebf30a",
+    "draw_status.tsv": "6761e598f709742a5c8056de2bf26bc3f98f827f5e6f210f0edd51bdac1b5b9a",
+    "draws.tsv": "3f30f50f32cc2d8cad4c4c8db6404a2ebd3ee0d1a3e523ffbf12840d6396459c",
+    "marginals.tsv": "b6d358e7f02ebb46665e51d1ce697da20e7113e8dbb93bf9d3812cad293d5ca9",
+    "observed_ranks.tsv": "fe55e963de62fb9931ab41d02337266b7c4a9e434c83c72a958be86a371e3290",
+    "summary.tsv": "d18976addc1844f610875b16b4820b29e4339376cce6eb997d7a0c24f59f1c8a",
+    "term_keys.tsv": "38bf04feb2b7640335a6c6ced168030e8934cfc82747731ddf772f288f4c1424",
+    "transitions.tsv": "bd5acc0cd07ff1233164f169ee3d2ed66ed62f6b7c491edeb28f1d0cc8109ddf"
+  }
+}

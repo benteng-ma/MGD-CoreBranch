@@ -1,0 +1,4 @@
+gate	criterion	observed	pass
+recurrent_innate_defense_direction	positive in at least 4 of 5 primary etiologic families	5/5 positive	True
+context_dependent_epithelial_fate	at least two fate classes show mixed directions across primary families	lipid_metabolism=True; secretion_proteostasis_ER=True; epithelial_barrier_wound=True; mitochondrial_oxidative=False	True
+two_dimensional_occupancy	primary profiles occupy both signs on epithelial-fate axis and span >=1.0 z units	min=-0.669; max=0.652	True

@@ -1,0 +1,36 @@
+{
+  "Figure_9": {
+    "pdf_width_mm": 186.97,
+    "fonts_embedded": [
+      "/HIQOUK+ArialMT",
+      "/HIQOUK+Arial-BoldMT"
+    ],
+    "pdf_vector_only": true,
+    "pixels": [
+      4416,
+      4216
+    ],
+    "tiff_dpi": [
+      600,
+      600
+    ],
+    "tiff_png_same": true
+  },
+  "Graphical_Abstract": {
+    "pdf_width_mm": 130.0,
+    "fonts_embedded": [
+      "/HIQOUK+ArialMT",
+      "/HIQOUK+Arial-BoldMT"
+    ],
+    "pdf_vector_only": true,
+    "pixels": [
+      3070,
+      1700
+    ],
+    "tiff_dpi": [
+      600,
+      600
+    ],
+    "tiff_png_same": true
+  }
+}

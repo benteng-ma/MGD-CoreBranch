@@ -1,0 +1,35 @@
+{
+  "python": "3.13.11",
+  "platform": "Windows",
+  "versions": {
+    "matplotlib": "3.10.8",
+    "PIL": "12.0.0",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3"
+  },
+  "fonts": {
+    "arial.ttf": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+    "arialbd.ttf": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af"
+  },
+  "input_manifest_sha256": "ee475d3effebb89451b6a46a6ff990abaf31e95bd27d934df592a87a385aa696",
+  "script_sha256": "e31f4845fa5f149d0f5da53339bf68453bc2cac3f7fc250d606f5b6b0a0a8de1",
+  "outputs": {
+    "Figure_9.pdf": "e0a12ae7618d49220cf793f9836298b9687a55e5fbb7ef47f2cc3564cb56330e",
+    "Figure_9.png": "4512c465e227fc34fe1ae5ddd3f10bb59864a253f3ee951e629a820c15fcc661",
+    "Figure_9.svg": "05e831f5d56a704e1700857972eafea9ed209d28e61d262fafd0ae0e46795e2d",
+    "Figure_9.tiff": "1f7ae70f795db2ba274ad8c12d46e17bc166ad943874a4299e915a7c888ede68",
+    "Graphical_Abstract.pdf": "26aade9c076935f842acb34fb9a210b2f74fa870c8571f494507c8def430f701",
+    "Graphical_Abstract.png": "40a1db7c7828f19b9446023a69048bb440ecacef8c5e09642e3fe9802351874b",
+    "Graphical_Abstract.svg": "edf777630ca1146dcf1cff393498ef6ccb937bb1603559edbc6d2eb24d388fef",
+    "Graphical_Abstract.tiff": "23351b91c120dcee05a558173378c6c685db35d6a50c6f646b0f8e517e0f2ee3"
+  },
+  "joint_percent_color_range": [
+    0,
+    35
+  ],
+  "omissions_retained": 9,
+  "first_to_fourth": 3113,
+  "fourth_8class": 8105,
+  "iterations": 10000,
+  "bounding_box_check": "PASS"
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "input": "formal_K5to20_selection_stats.csv",
+    "sha256": "b6d98a7da2e95d434ac38b903d4ee4127ff783fdc7b4f5ca1e994a82791a28e1",
+    "origin": "MGD_Sensitivity_2026-12-24/Supplementary_Code.zip",
+    "source_sha256": "b9f69b69a59292ceff559f51d3ec9c4f73d128d5f462522cd2c0f6571ad9182e",
+    "archive_member_or_sheet": "archive/ijms_figure_sources/figure1/inputs/formal_K5to20_selection_stats.csv",
+    "columns": "original table"
+  },
+  {
+    "input": "formal_K8_P7_P8_library_age_summary.csv",
+    "sha256": "5315c06005bb65eb45c4fd8187ac7a82c4dc6c62a923862e5441ebe388a14e11",
+    "origin": "MGD_Sensitivity_2026-12-24/Supplementary_Code.zip",
+    "source_sha256": "b9f69b69a59292ceff559f51d3ec9c4f73d128d5f462522cd2c0f6571ad9182e",
+    "archive_member_or_sheet": "archive/ijms_figure_sources/figure1/inputs/formal_K8_P7_P8_library_age_summary.csv",
+    "columns": "original table"
+  },
+  {
+    "input": "formal_K8_curated_pathways_with_stats.csv",
+    "sha256": "c412a3b3a076c5c0091320cd6b87c8173f81ca2ba2be4616f9cfc5a53ce3ac14",
+    "origin": "MGD_Sensitivity_2026-12-24/Supplementary_Code.zip",
+    "source_sha256": "b9f69b69a59292ceff559f51d3ec9c4f73d128d5f462522cd2c0f6571ad9182e",
+    "archive_member_or_sheet": "archive/ijms_figure_sources/figure1/inputs/formal_K8_curated_pathways_with_stats.csv",
+    "columns": "original table"
+  },
+  {
+    "input": "formal_K8_mean_usage_by_MG_state.csv",
+    "sha256": "670228c76143d4983900bb9591340ece097bac5f847e96c65ac1bd6a3e0ccfd2",
+    "origin": "MGD_Sensitivity_2026-12-24/Supplementary_Code.zip",
+    "source_sha256": "b9f69b69a59292ceff559f51d3ec9c4f73d128d5f462522cd2c0f6571ad9182e",
+    "archive_member_or_sheet": "archive/ijms_figure_sources/figure1/inputs/formal_K8_mean_usage_by_MG_state.csv",
+    "columns": "original table"
+  },
+  {
+    "input": "Awat2_state_composition.tsv",
+    "sha256": "6f33ea20c82433ab7130519dd0d4511855f6f048c64a36bc2b346f39a6f8bbab",
+    "origin": "MGD_CoreBranch_BiologyDirect_v1.1.0_INITIAL_SUBMISSION_READY_v4/Additional_file_3.xlsx",
+    "source_sha256": "fe70ebd8f469575c810141b20bcfb38b6b7ea41a19f55f66baa1e77c69f9e995",
+    "archive_member_or_sheet": "Awat2_state_composition",
+    "columns": [
+      "State",
+      "WT1_count",
+      "WT2_count",
+      "WT3_count",
+      "KO_count",
+      "WT1_pct",
+      "WT2_pct",
+      "WT3_pct",
+      "KO_pct",
+      "KO_minus_WT3_pp"
+    ]
+  },
+  {
+    "input": "Awat2_state_defense.tsv",
+    "sha256": "0254a9a165531823c43b779d6b5ae8c63daf8cd74769463dd25352e4b3c5e370",
+    "origin": "MGD_CoreBranch_BiologyDirect_v1.1.0_INITIAL_SUBMISSION_READY_v4/Additional_file_3.xlsx",
+    "source_sha256": "fe70ebd8f469575c810141b20bcfb38b6b7ea41a19f55f66baa1e77c69f9e995",
+    "archive_member_or_sheet": "Awat2_state_defense",
+    "columns": [
+      "State",
+      "Gene",
+      "log2FC_KO_vs_WT3",
+      "KO_CPM_above_all_3_WT"
+    ]
+  },
+  {
+    "input": "Hsd3b6_FDR_UP.tsv",
+    "sha256": "315fd4286f5e3cd3dd44fc0d27101298bbdd85354c5e563c2a0228f29b3f517e",
+    "origin": "MGD_CoreBranch_BiologyDirect_v1.1.0_INITIAL_SUBMISSION_READY_v4/Additional_file_3.xlsx",
+    "source_sha256": "fe70ebd8f469575c810141b20bcfb38b6b7ea41a19f55f66baa1e77c69f9e995",
+    "archive_member_or_sheet": "Hsd3b6_FDR_UP",
+    "columns": [
+      "Gene",
+      "log2FoldChange",
+      "adj_pvalue"
+    ]
+  },
+  {
+    "input": "Hsd3b6_FDR_DOWN.tsv",
+    "sha256": "fa6a99911769476d2e23de9339a125c8369c67f730e355b1a9feaa00a2efa747",
+    "origin": "MGD_CoreBranch_BiologyDirect_v1.1.0_INITIAL_SUBMISSION_READY_v4/Additional_file_3.xlsx",
+    "source_sha256": "fe70ebd8f469575c810141b20bcfb38b6b7ea41a19f55f66baa1e77c69f9e995",
+    "archive_member_or_sheet": "Hsd3b6_FDR_DOWN",
+    "columns": [
+      "Gene",
+      "log2FoldChange",
+      "adj_pvalue"
+    ]
+  },
+  {
+    "input": "CrossModel_overlap.tsv",
+    "sha256": "080949f59e795efbd64e54f7a9cabb17bfca1f5f4f7eac933a6ffac71c9477a4",
+    "origin": "MGD_CoreBranch_BiologyDirect_v1.1.0_INITIAL_SUBMISSION_READY_v4/Additional_file_3.xlsx",
+    "source_sha256": "fe70ebd8f469575c810141b20bcfb38b6b7ea41a19f55f66baa1e77c69f9e995",
+    "archive_member_or_sheet": "CrossModel_overlap",
+    "columns": [
+      "Gene",
+      "Hsd3b6_log2FC",
+      "Awat2_KO_above_all_WT"
+    ]
+  },
+  {
+    "input": "Awat2_WTref_GSEA_summary.tsv",
+    "sha256": "7d98de37e9649070ab03843a136eba583af7134d836179c2ea5637261221b6f3",
+    "origin": "MGD_CoreBranch_BiologyDirect_v1.1.0_INITIAL_SUBMISSION_READY_v4/Additional_file_3.xlsx",
+    "source_sha256": "fe70ebd8f469575c810141b20bcfb38b6b7ea41a19f55f66baa1e77c69f9e995",
+    "archive_member_or_sheet": "Awat2_WTref_GSEA_summary",
+    "columns": [
+      "Comparison",
+      "Rank genes",
+      "Pathway",
+      "10-run stability",
+      "NES_min",
+      "NES_max",
+      "Max_FDR_q"
+    ]
+  },
+  {
+    "input": "rat_lipids.tsv",
+    "sha256": "ff726042c1c92d038555f36dca0b9d8bb41fc038ceccd6edaaa2858662b2a9e8",
+    "origin": "MGD_Sensitivity_2026-12-24/Supplementary_Results.zip",
+    "source_sha256": "03a4afbca28d3c3f3404352310fd5c9149933a893c78d0954c2c967d0a5c0944",
+    "archive_member_or_sheet": "derived_tables/tables/GSE277020_UVB_LIPID_CLASS_SUMMARY_2026-08-31.tsv",
+    "columns": [
+      "lipid_class",
+      "species_count",
+      "median_log2_UVB_to_control_ratio",
+      "positive_species_count",
+      "negative_species_count"
+    ]
+  },
+  {
+    "input": "rat_class_effects.tsv",
+    "sha256": "dcfc021457e47720f36bd5e4fa75af93916e5955ee89d2107cadfb0ad1dcedab",
+    "origin": "MGD_Sensitivity_2026-12-24/Supplementary_Results.zip",
+    "source_sha256": "03a4afbca28d3c3f3404352310fd5c9149933a893c78d0954c2c967d0a5c0944",
+    "archive_member_or_sheet": "derived_tables/tables_v3/MGD_DUAL_AXIS_CLASS_PROFILES_V3_2026-09-01.tsv",
+    "columns": [
+      "dataset",
+      "contrast",
+      "profile_label",
+      "module_class",
+      "class_effect"
+    ]
+  }
+]

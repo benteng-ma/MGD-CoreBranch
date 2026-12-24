@@ -1,0 +1,8 @@
+{
+  "python": "3.13.11",
+  "distance_checks": 80000,
+  "max_absolute_error": 1.7763568394002505e-15,
+  "all_rank_bounds_verified": true,
+  "all_transitions_and_paired_counts_verified": true,
+  "verifier_sha256": "6001d133f3f02ba21a50150656a52c4a6cde4d5dc761aadb88c2c13d2015e429"
+}

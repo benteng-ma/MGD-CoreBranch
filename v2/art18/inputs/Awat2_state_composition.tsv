@@ -1,0 +1,7 @@
+State	WT1_count	WT2_count	WT3_count	KO_count	WT1_pct	WT2_pct	WT3_pct	KO_pct	KO_minus_WT3_pp
+Basal duct	88	82	307	94	8.22	9.92	13.52	1.98	-11.54
+Differentiated duct	162	129	253	1512	15.14	15.6	11.15	31.93	20.78
+Defense/stress duct-like	309	265	609	1226	28.88	32.04	26.83	25.89	-0.94
+Cycling MG	126	96	228	738	11.78	11.61	10.04	15.58	5.54
+Early/differentiating meibocyte	263	169	481	607	24.58	20.44	21.19	12.82	-8.37
+Lipogenic/differentiated meibocyte	122	86	392	559	11.4	10.4	17.27	11.8	-5.47

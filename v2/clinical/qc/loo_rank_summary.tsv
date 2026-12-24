@@ -1,0 +1,13 @@
+family	omissions	n	first_two	last_eight	first_two_last_eight	same_pair_as_full	first_eight	min_two	max_two	min_eight	max_eight
+aging	All	12	3	0	0	7	0	1.0	4.0	2.0	3.0
+aging	Control	6	2	0	0	3	0	1.0	4.0	2.0	2.0
+aging	MGD	6	1	0	0	4	0	1.0	4.0	2.0	3.0
+Awat2_loss	All	12	0	3	0	7	1	2.0	4.0	1.0	4.0
+Awat2_loss	Control	6	0	2	0	3	1	2.0	4.0	1.0	4.0
+Awat2_loss	MGD	6	0	1	0	4	0	3.0	4.0	3.0	4.0
+Hsd3b6_loss	All	12	0	0	0	10	10	2.0	3.0	1.0	3.0
+Hsd3b6_loss	Control	6	0	0	0	5	5	2.0	3.0	1.0	3.0
+Hsd3b6_loss	MGD	6	0	0	0	5	5	2.0	2.0	1.0	2.0
+UVB	All	12	9	9	9	9	1	1.0	3.0	1.0	4.0
+UVB	Control	6	4	4	4	4	0	1.0	3.0	3.0	4.0
+UVB	MGD	6	5	5	5	5	1	1.0	3.0	1.0	4.0

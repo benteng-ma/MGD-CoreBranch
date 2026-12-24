@@ -1,0 +1,65 @@
+{
+  "python": "3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:58) [MSC v.1929 64 bit (AMD64)]",
+  "os": "Windows",
+  "font": "Arial",
+  "font_sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+  "tool": "Python Matplotlib, numerical data only",
+  "version": {
+    "pandas": "2.3.3",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8",
+    "PIL": "12.0.0"
+  },
+  "script_sha256": "5d3719c8528b2337c1f44cba79ba5154bf889a4e0b11896ab3912fbfb21bb993",
+  "input_manifest": "7e303eb844798bba62666686a7114519380b55f6ce737abe92cf392d3fecc7e8",
+  "figures": {
+    "Figure_1.pdf": {
+      "bytes": 75877,
+      "sha256": "19c395b57a116d99fa1e259c6841390ccb18250c44e0a4c0cc990d2ef5eb09d9"
+    },
+    "Figure_1.png": {
+      "bytes": 832208,
+      "sha256": "a09c456b3faf84a5dbb795398bab8fe82ad6ab3596247b20796861502a60d426"
+    },
+    "Figure_1.svg": {
+      "bytes": 121239,
+      "sha256": "e0d3e71b8bea2e9dacf3497f719c8a82ab75c39fdbe9f78c16b31dd57474dc3d"
+    },
+    "Figure_1.tiff": {
+      "bytes": 1927408,
+      "sha256": "ba86f63c6cb9d1637de89c7e9f263290cab179c567c3ed3025a09993981391f1"
+    },
+    "Figure_2.pdf": {
+      "bytes": 112859,
+      "sha256": "64b5e0c50647d222946464d88efd4eea913b01ec0912fd65ff51388d77cac982"
+    },
+    "Figure_2.png": {
+      "bytes": 895224,
+      "sha256": "07112bce96019df929f4688acd78b9b140ccd0c830e46165f2c3d1f56c46909f"
+    },
+    "Figure_2.svg": {
+      "bytes": 125946,
+      "sha256": "b0c7a3a05ce9b478f08d8ab8e7384033c39a2233ed0bde357dacb2e7ce100235"
+    },
+    "Figure_2.tiff": {
+      "bytes": 1816152,
+      "sha256": "30c8d04c405fee44c8fcf6cc61733980dff6a7187fbfac146a1cfb48293767dd"
+    },
+    "Figure_5.pdf": {
+      "bytes": 55866,
+      "sha256": "236acfd4030479385bbb13f4c029a5132f623058a6427a840ebddc4a56fa076e"
+    },
+    "Figure_5.png": {
+      "bytes": 512121,
+      "sha256": "532e64362d6fb8d7fae61832fe83a574728ea4ec1460ab5f499e3f020f9b59c8"
+    },
+    "Figure_5.svg": {
+      "bytes": 52591,
+      "sha256": "f041ebd9366f5d3b7e866718d0a7b531ca93c3e8107f100b58a782c49fe0a03b"
+    },
+    "Figure_5.tiff": {
+      "bytes": 988338,
+      "sha256": "ef54aebc679d11ff2e0e88c5c429d2e5586b8054ebaa0e9998a41bfc4e5315d2"
+    }
+  }
+}

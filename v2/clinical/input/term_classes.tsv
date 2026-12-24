@@ -1,0 +1,31 @@
+term	module_class
+Apical Junction	epithelial_barrier_wound
+Epithelial Mesenchymal Transition	epithelial_barrier_wound
+Protein Secretion	secretion_proteostasis_ER
+Unfolded Protein Response	secretion_proteostasis_ER
+Fatty Acid Metabolism	lipid_metabolism
+Oxidative Phosphorylation	mitochondrial_oxidative
+Reactive Oxygen Species Pathway	mitochondrial_oxidative
+Inflammatory Response	innate_neuroimmune
+Complement	innate_neuroimmune
+Allograft Rejection	adaptive_immune
+Interferon Alpha Response	interferon_positive_control
+Interferon Gamma Response	interferon_positive_control
+Wound Healing (GO:0042060)	epithelial_barrier_wound
+Epithelial Cell Migration (GO:0010631)	epithelial_barrier_wound
+Tight Junction Assembly (GO:0120192)	epithelial_barrier_wound
+Protein Secretion (GO:0009306)	secretion_proteostasis_ER
+Endoplasmic Reticulum to Golgi Vesicle-Mediated Transport (GO:0006888)	secretion_proteostasis_ER
+Response to Endoplasmic Reticulum Stress (GO:0034976)	secretion_proteostasis_ER
+Lipid Biosynthetic Process (GO:0008610)	lipid_metabolism
+Lipid Transport (GO:0006869)	lipid_metabolism
+Fatty Acid Beta-Oxidation (GO:0006635)	lipid_metabolism
+Mitochondrial Respiratory Chain Complex Assembly (GO:0033108)	mitochondrial_oxidative
+Cellular Response to Oxidative Stress (GO:0034599)	mitochondrial_oxidative
+Macrophage Activation (GO:0042116)	innate_neuroimmune
+Positive Regulation of Neuroinflammatory Response (GO:0150078)	innate_neuroimmune
+T Cell Activation (GO:0042110)	adaptive_immune
+B Cell Activation (GO:0042113)	adaptive_immune
+Sensory Perception of Pain (GO:0019233)	sensory_neuron_injury
+Response to Axon Injury (GO:0048678)	sensory_neuron_injury
+Neuron Apoptotic Process (GO:0051402)	sensory_neuron_injury

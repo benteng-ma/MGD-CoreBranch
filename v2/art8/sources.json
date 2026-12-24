@@ -1,0 +1,40 @@
+{
+  "score": {
+    "file": "inputs/score.tsv",
+    "sha256": "4dea3e9035f3c65706c173b4a8492de1288de827d7793f0473467606aaeb6e22",
+    "source_sha256": "bd4e772dc0073aee8591ecd0d3e88690e8d94a5e05920f74ed72c3b9c158e7bb",
+    "selection": "MGD indicator and two plotted coordinates only. Original row order."
+  },
+  "axis": {
+    "file": "archive/ijms_figure_sources/complete_class_display/inputs/tables_v3/GSE17822_AXIS_EXACT_TESTS_V3_2026-09-01.tsv",
+    "sha256": "27ac73e4f3d225f3d2e301a62e5cb81d3ac6d388f9d6789f4dcfdce4efec976a"
+  },
+  "genes": {
+    "file": "archive/ijms_figure_sources/complete_class_display/inputs/tables_v4/GSE17822_TOP_DIRECTIONAL_GENES_V4_2026-09-01.tsv",
+    "sha256": "8a5a01aaf64de6937b46dd16e4f87045c1329c736252d35d865904232d43f444"
+  },
+  "terms": {
+    "file": "clinical/results/loo_terms.tsv",
+    "sha256": "afa271a2f6c00ff238a5a3bb95bbb3815489f7a934a91b461fab3b75d4cb3dfd"
+  },
+  "terms_qc": {
+    "file": "clinical/qc/loo_terms.tsv",
+    "sha256": "5dc65cb7cf2151ea580c8be7269238178652c82b0ae4755382b98784e85fbd86"
+  },
+  "classes": {
+    "file": "clinical/results/loo_classes.tsv",
+    "sha256": "ae3d9fd9045818947db9f48b5f5d99f0c8f5d46e6f868c779f487f952775f8f1"
+  },
+  "classes_qc": {
+    "file": "clinical/qc/loo_classes.tsv",
+    "sha256": "c561ba677de363733e377beca8d4e6ea26bfde5c74e6c7ab7440c10e7d5fde9d"
+  },
+  "fits_qc": {
+    "file": "clinical/qc/loo_fits.tsv",
+    "sha256": "96e89b56ae70c7907913de4a4edb9408c6d6ff54a2a760d450e1c6d0ca2f7f37"
+  },
+  "fits": {
+    "file": "clinical/results/loo_fits.tsv",
+    "sha256": "657bf09e6b6d6dc7600cf6dc1f11e34bd2b1dc08b5747b245bde408fcf2d617e"
+  }
+}
