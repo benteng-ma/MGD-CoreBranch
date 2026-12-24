@@ -4,7 +4,7 @@
 
 Benteng Ma and Baihua Chen
 
-[Version 2.0.0](https://github.com/benteng-ma/MGD-CoreBranch/releases/tag/v2.0.0) · [All archived versions](https://doi.org/10.5281/zenodo.22042997) · [Reproduction guide](v2/README.md)
+[Version 2.0.0](https://github.com/benteng-ma/MGD-CoreBranch/releases/tag/v2.0.0) · [Version DOI 10.5281/zenodo.25608038](https://doi.org/10.5281/zenodo.25608038) · [All archived versions](https://doi.org/10.5281/zenodo.22042997) · [Reproduction guide](v2/README.md)
 
 ## What changed in version 2
 
